@@ -29,6 +29,16 @@
   "file": "SouravBeraAkaSpeed__xiryn.jpg",
   "still": "SouravBeraAkaSpeed__xiryn.jpg"
  },
+ "helderpgoncalves/feedbot": {
+  "repo": "helderpgoncalves/feedbot",
+  "url": "https://raw.githubusercontent.com/helderpgoncalves/feedbot/HEAD/docs/assets/install.gif",
+  "alt": "Feedbot installer running curl -fsSL https://get.feedbot.dev | sh",
+  "score": 0.1,
+  "type": "image/gif",
+  "bytes": 1320905,
+  "file": "helderpgoncalves__feedbot.gif",
+  "still": "helderpgoncalves__feedbot.jpg"
+ },
  "hlibsuslov/telegram-bot-ui": {
   "repo": "hlibsuslov/telegram-bot-ui",
   "url": "https://raw.githubusercontent.com/hlibsuslov/telegram-bot-ui/HEAD/docs/assets/demo.gif",
@@ -58,6 +68,16 @@
   "bytes": 35088,
   "file": "ortegarod__openclaw-vps-deploy.jpg",
   "still": "ortegarod__openclaw-vps-deploy.jpg"
+ },
+ "qwwiwi/codex-cli-telegram-plugin": {
+  "repo": "qwwiwi/codex-cli-telegram-plugin",
+  "url": "https://raw.githubusercontent.com/qwwiwi/codex-cli-telegram-plugin/HEAD/docs/images/banner-dark.png",
+  "alt": "Codex CLI Telegram Plugin",
+  "score": -2.5,
+  "type": "image/png",
+  "bytes": 1239043,
+  "file": "qwwiwi__codex-cli-telegram-plugin.jpg",
+  "still": "qwwiwi__codex-cli-telegram-plugin.jpg"
  },
  "smixs/pi-durable-telegram": {
   "repo": "smixs/pi-durable-telegram",

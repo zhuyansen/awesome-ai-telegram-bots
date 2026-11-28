@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-27",
+ "generated": "2026-11-28",
  "source": "https://agentskillshub.top/best/telegram-bot/",
  "kinds": [
   {
@@ -53,7 +53,7 @@
   {
    "repo_full_name": "tbxark/ChatGPT-Telegram-Workers",
    "path": null,
-   "stars": 3819,
+   "stars": 3818,
    "description": "Easily deploy your Telegram ChatGPT bot on Cloudflare Workers (or Vercel, Docker...).",
    "kind": "assistant",
    "security_grade": "safe",
@@ -93,7 +93,7 @@
   {
    "repo_full_name": "smixs/agent-second-brain",
    "path": null,
-   "stars": 512,
+   "stars": 513,
    "description": "An always-on second brain you talk to. Voice notes in Telegram → typed, linked knowledge in your Obsidian vault. Runs 24/7 on the Claude subscription you already have.",
    "kind": "assistant",
    "security_grade": "safe",
@@ -143,7 +143,7 @@
   {
    "repo_full_name": "nalgeon/pokitoki",
    "path": null,
-   "stars": 342,
+   "stars": 341,
    "description": "Humble AI Telegram Bot",
    "kind": "assistant",
    "security_grade": "safe",
@@ -153,7 +153,7 @@
   {
    "repo_full_name": "smixs/iva-agent",
    "path": null,
-   "stars": 312,
+   "stars": 314,
    "description": "AI assistant in Telegram that remembers everything and helps you run your life. Self-hosted in one command.",
    "kind": "assistant",
    "security_grade": "safe",
@@ -303,7 +303,7 @@
   {
    "repo_full_name": "Kourva/AwesomeChatGPTBot",
    "path": null,
-   "stars": 152,
+   "stars": 154,
    "description": "Async pyTelegramBotAPI bot with a modular multi-provider layer, streaming, Cloudflare worker proxy, sessions, inline mode. Free, no API key.",
    "kind": "assistant",
    "security_grade": "safe",
@@ -323,7 +323,7 @@
   {
    "repo_full_name": "Hamster-Prime/Smart_Group_Bot",
    "path": null,
-   "stars": 115,
+   "stars": 116,
    "description": "基于 LLM 的 Telegram 群聊智能管理机器人 — 智能决策、知识库 RAG、内容审查、贴纸学习、联网搜索、多层记忆架构",
    "kind": "assistant",
    "security_grade": "safe",
@@ -553,7 +553,7 @@
   {
    "repo_full_name": "tuuject/surowan",
    "path": null,
-   "stars": 48,
+   "stars": 49,
    "description": "基于 Agent 的 AI 驱动 Telegram Bot「塑料碗」",
    "kind": "assistant",
    "security_grade": "safe",
@@ -953,7 +953,7 @@
   {
    "repo_full_name": "overwirehq/claude-code-telegram",
    "path": null,
-   "stars": 2834,
+   "stars": 2835,
    "description": "A powerful Telegram bot that provides remote access to Claude Code, enabling developers to interact with their projects from anywhere with full AI assistance and session persistence.",
    "kind": "remote",
    "security_grade": "safe",
@@ -973,7 +973,7 @@
   {
    "repo_full_name": "banteg/takopi",
    "path": null,
-   "stars": 1060,
+   "stars": 1059,
    "description": "he just wants to help-pi!",
    "kind": "remote",
    "security_grade": "safe",
@@ -983,7 +983,7 @@
   {
    "repo_full_name": "hanxiao/claudecode-telegram",
    "path": null,
-   "stars": 613,
+   "stars": 612,
    "description": "Telegram bridge for Claude Code",
    "kind": "remote",
    "security_grade": "safe",
@@ -1013,7 +1013,7 @@
   {
    "repo_full_name": "SouravBeraAkaSpeed/xiryn",
    "path": null,
-   "stars": 441,
+   "stars": 443,
    "description": "Xiryn — the open-source personal agent. Does everything Muse, Grok Bot and Dots do, on your own computer: each agent gets its own Linux desktop in Docker, any model with your keys, an encrypted vault, and control from Telegram.",
    "kind": "remote",
    "security_grade": "safe",
@@ -1073,7 +1073,7 @@
   {
    "repo_full_name": "NachoSEO/claudegram",
    "path": null,
-   "stars": 157,
+   "stars": 156,
    "description": "Telegram bot that bridges messages to Claude Code",
    "kind": "remote",
    "security_grade": "safe",
@@ -1171,6 +1171,16 @@
    "license": "MIT"
   },
   {
+   "repo_full_name": "0xtbug/telbot",
+   "path": null,
+   "stars": 88,
+   "description": "Go-based tool for managing Telkomsel accounts via Telegram Bot, Terminal CLI, or MCP Server (for AI agents).",
+   "kind": "remote",
+   "security_grade": "caution",
+   "language": "Go",
+   "license": null
+  },
+  {
    "repo_full_name": "areweai/tsgram-mcp",
    "path": null,
    "stars": 88,
@@ -1179,16 +1189,6 @@
    "security_grade": "caution",
    "language": "JavaScript",
    "license": "MIT"
-  },
-  {
-   "repo_full_name": "0xtbug/telbot",
-   "path": null,
-   "stars": 87,
-   "description": "Go-based tool for managing Telkomsel accounts via Telegram Bot, Terminal CLI, or MCP Server (for AI agents).",
-   "kind": "remote",
-   "security_grade": "caution",
-   "language": "Go",
-   "license": null
   },
   {
    "repo_full_name": "littlebearapps/untether",
@@ -1551,6 +1551,16 @@
    "license": "MIT"
   },
   {
+   "repo_full_name": "qwwiwi/codex-cli-telegram-plugin",
+   "path": null,
+   "stars": 6,
+   "description": "OpenAI Codex CLI as your personal agent in Telegram – a ready setup: autonomous work, parallel sessions, live status card, widgets, self-check. Built on the Codex app-server.",
+   "kind": "remote",
+   "security_grade": "caution",
+   "language": "TypeScript",
+   "license": "Apache-2.0"
+  },
+  {
    "repo_full_name": "simontt88/thronglets",
    "path": null,
    "stars": 6,
@@ -1621,6 +1631,16 @@
    "license": "Apache-2.0"
   },
   {
+   "repo_full_name": "helderpgoncalves/feedbot",
+   "path": null,
+   "stars": 5,
+   "description": "Turn community chat into a structured product backlog — Telegram + dashboard + MCP for Claude Code.",
+   "kind": "remote",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "junecv/vibeIDE",
    "path": null,
    "stars": 5,
@@ -1653,7 +1673,7 @@
   {
    "repo_full_name": "aiogram/aiogram",
    "path": null,
-   "stars": 5950,
+   "stars": 5953,
    "description": "aiogram is a modern and fully asynchronous framework for Telegram Bot API written in Python using asyncio",
    "kind": "framework",
    "security_grade": "safe",
@@ -1663,7 +1683,7 @@
   {
    "repo_full_name": "chigwell/telegram-mcp",
    "path": null,
-   "stars": 2101,
+   "stars": 2106,
    "description": "Telegram MCP server powered by Telethon to let MCP clients read chats, manage groups, and send/modify messages, media, contacts, and settings.",
    "kind": "framework",
    "security_grade": "safe",
@@ -1983,7 +2003,7 @@
   {
    "repo_full_name": "groupultra/telegram-search",
    "path": null,
-   "stars": 4159,
+   "stars": 4158,
    "description": "🔍 导出并模糊搜索 Telegram 聊天记录 | Export and fuzzy search your Telegram chat history",
    "kind": "utility",
    "security_grade": "safe",
@@ -2003,7 +2023,7 @@
   {
    "repo_full_name": "patheticGeek/torrent-aio-bot",
    "path": null,
-   "stars": 328,
+   "stars": 327,
    "description": "A bot for searching and downloading torrents easily with website and telegram bot",
    "kind": "utility",
    "security_grade": "safe",
@@ -2033,7 +2053,7 @@
   {
    "repo_full_name": "akynazh/tg-search-bot",
    "path": null,
-   "stars": 203,
+   "stars": 204,
    "description": "A smart AI telegram bot for searching and auto-saving.",
    "kind": "utility",
    "security_grade": "safe",
@@ -2383,7 +2403,7 @@
   {
    "repo_full_name": "MiHaKun/Telegram-interactive-bot",
    "path": null,
-   "stars": 370,
+   "stars": 369,
    "description": "Telegram(电报/纸飞机)的开源双向机器人（客服机器人？）。避免垃圾信息；让被限制的客户可以顺利联系到你；支持后台分组，算是一个简易的CRM系统。Open-source interactive bot on Telegram. Avoid spam messages; allow restricted customers to contact you smoothly.Simple CRM system.",
    "kind": "business",
    "security_grade": "safe",
@@ -2393,7 +2413,7 @@
   {
    "repo_full_name": "ilyarolf/AiogramShopBot",
    "path": null,
-   "stars": 257,
+   "stars": 258,
    "description": "Open-source Telegram e-commerce bot built with Aiogram 3 for selling digital and physical goods with crypto payments and referral system.",
    "kind": "business",
    "security_grade": "safe",
@@ -2473,7 +2493,7 @@
   {
    "repo_full_name": "Opselon/ForexTradingBot",
    "path": null,
-   "stars": 64,
+   "stars": 63,
    "description": "ForexSignalBot is an advanced, AI-driven Telegram bot meticulously engineered for the Forex market. It delivers real-time, high-precision trading signals, aggregates intelligent market news, and features an integrated auto-forwarder for seamless execution with trading clients. Built on .NET 9 with Clean Architecture and Domain-Driven Design",
    "kind": "business",
    "security_grade": "caution",

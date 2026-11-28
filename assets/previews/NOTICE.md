@@ -7,10 +7,12 @@ authors and stay under the license of the project they come from. To have one re
 | File | Project | License | Original |
 |---|---|---|---|
 | `EvilFreelancer__tgfake.jpg` | [EvilFreelancer/tgfake](https://github.com/EvilFreelancer/tgfake) | MIT | [source](https://raw.githubusercontent.com/EvilFreelancer/tgfake/HEAD/docs/assets/chat-page.png) |
+| `helderpgoncalves__feedbot.gif` | [helderpgoncalves/feedbot](https://github.com/helderpgoncalves/feedbot) | MIT | [source](https://raw.githubusercontent.com/helderpgoncalves/feedbot/HEAD/docs/assets/install.gif) |
 | `hlibsuslov__telegram-bot-ui.gif` | [hlibsuslov/telegram-bot-ui](https://github.com/hlibsuslov/telegram-bot-ui) | MIT | [source](https://raw.githubusercontent.com/hlibsuslov/telegram-bot-ui/HEAD/docs/assets/demo.gif) |
 | `HNF-FRN__Reel-watcher-telegram-Agent.gif` | [HNF-FRN/Reel-watcher-telegram-Agent](https://github.com/HNF-FRN/Reel-watcher-telegram-Agent) | MIT | [source](https://raw.githubusercontent.com/HNF-FRN/Reel-watcher-telegram-Agent/HEAD/docs/assets/chat-demo.gif) |
 | `imkofty__Hermuse.jpg` | [imkofty/Hermuse](https://github.com/imkofty/Hermuse) | MIT | [source](https://raw.githubusercontent.com/imkofty/Hermuse/HEAD/assets/banner.png) |
 | `ortegarod__openclaw-vps-deploy.jpg` | [ortegarod/openclaw-vps-deploy](https://github.com/ortegarod/openclaw-vps-deploy) | MIT | [source](https://raw.githubusercontent.com/ortegarod/openclaw-vps-deploy/HEAD/assets/first-reply.jpg) |
+| `qwwiwi__codex-cli-telegram-plugin.jpg` | [qwwiwi/codex-cli-telegram-plugin](https://github.com/qwwiwi/codex-cli-telegram-plugin) | Apache-2.0 | [source](https://raw.githubusercontent.com/qwwiwi/codex-cli-telegram-plugin/HEAD/docs/images/banner-dark.png) |
 | `smixs__pi-durable-telegram.jpg` | [smixs/pi-durable-telegram](https://github.com/smixs/pi-durable-telegram) | MIT | [source](https://raw.githubusercontent.com/smixs/pi-durable-telegram/HEAD/assets/header.webp) |
 | `SouravBeraAkaSpeed__xiryn.jpg` | [SouravBeraAkaSpeed/xiryn](https://github.com/SouravBeraAkaSpeed/xiryn) | MIT | [source](https://raw.githubusercontent.com/SouravBeraAkaSpeed/xiryn/HEAD/docs/assets/workstation.png) |
 | `turmyshevd__openclawgotchi.gif` | [turmyshevd/openclawgotchi](https://github.com/turmyshevd/openclawgotchi) | MIT | [source](https://raw.githubusercontent.com/turmyshevd/openclawgotchi/HEAD/docs/assets/demo.gif) |
