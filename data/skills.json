@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28",
+ "generated": "2026-11-29",
  "source": "https://agentskillshub.top/best/telegram-bot/",
  "kinds": [
   {
@@ -53,7 +53,7 @@
   {
    "repo_full_name": "tbxark/ChatGPT-Telegram-Workers",
    "path": null,
-   "stars": 3818,
+   "stars": 3820,
    "description": "Easily deploy your Telegram ChatGPT bot on Cloudflare Workers (or Vercel, Docker...).",
    "kind": "assistant",
    "security_grade": "safe",
@@ -243,7 +243,7 @@
   {
    "repo_full_name": "sudo-eugene/Connect-Telegram-Bot-to-Google-Sheets-ChatGPT-OpenAI",
    "path": null,
-   "stars": 191,
+   "stars": 190,
    "description": "Connect Telegram Bot to Google Sheets via Google Apps Scripts",
    "kind": "assistant",
    "security_grade": "safe",
@@ -253,7 +253,7 @@
   {
    "repo_full_name": "imkofty/Hermuse",
    "path": null,
-   "stars": 178,
+   "stars": 177,
    "description": "Hermuse (Hermes + Muse) — personal AI agent stack built for Muse: Hermes + 9Router + Telegram gateway, automated install, Cloudflare tunnel, watchdog. Runs on a VPS or your own machine; works with other agents & tools too. | Stack agen AI pribadi yang dibangun untuk Muse — jalan di VPS/mesin sendiri, bisa dipakai agen & tool lain juga.",
    "kind": "assistant",
    "security_grade": "caution",
@@ -291,6 +291,16 @@
    "license": null
   },
   {
+   "repo_full_name": "Kourva/AwesomeChatGPTBot",
+   "path": null,
+   "stars": 155,
+   "description": "Async pyTelegramBotAPI bot with a modular multi-provider layer, streaming, Cloudflare worker proxy, sessions, inline mode. Free, no API key.",
+   "kind": "assistant",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "kargarisaac/telegram_link_summarizer_agent",
    "path": null,
    "stars": 155,
@@ -299,16 +309,6 @@
    "security_grade": "caution",
    "language": "Python",
    "license": "Apache-2.0"
-  },
-  {
-   "repo_full_name": "Kourva/AwesomeChatGPTBot",
-   "path": null,
-   "stars": 154,
-   "description": "Async pyTelegramBotAPI bot with a modular multi-provider layer, streaming, Cloudflare worker proxy, sessions, inline mode. Free, no API key.",
-   "kind": "assistant",
-   "security_grade": "safe",
-   "language": "Python",
-   "license": "MIT"
   },
   {
    "repo_full_name": "innightwolfsleep/llm_telegram_bot",
@@ -563,7 +563,7 @@
   {
    "repo_full_name": "ahkarimi/chapar",
    "path": null,
-   "stars": 41,
+   "stars": 40,
    "description": "Self-hosted Telegram bot for AI-driven chart analysis and market intelligence. FastAPI + Celery + Redis + PostgreSQL.",
    "kind": "assistant",
    "security_grade": "safe",
@@ -573,7 +573,7 @@
   {
    "repo_full_name": "AbuZar-Ansarii/Openclaw-phone-control",
    "path": null,
-   "stars": 37,
+   "stars": 38,
    "description": "OpenClaw allows you to manage your phone via a Telegram bot using the power of local AI (Ollama). No root access is required, making it accessible for almost any modern Android device",
    "kind": "assistant",
    "security_grade": "caution",
@@ -931,6 +931,16 @@
    "license": null
   },
   {
+   "repo_full_name": "shakhruz/mila-agent",
+   "path": null,
+   "stars": 5,
+   "description": "Your own AI employee on Telegram. Open source. She answers clients, keeps your tasks, and asks before anything important.",
+   "kind": "assistant",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "Apache-2.0"
+  },
+  {
    "repo_full_name": "tanishra/Telegram-Smart-Agent-Bot",
    "path": null,
    "stars": 5,
@@ -953,7 +963,7 @@
   {
    "repo_full_name": "overwirehq/claude-code-telegram",
    "path": null,
-   "stars": 2835,
+   "stars": 2837,
    "description": "A powerful Telegram bot that provides remote access to Claude Code, enabling developers to interact with their projects from anywhere with full AI assistance and session persistence.",
    "kind": "remote",
    "security_grade": "safe",
@@ -963,7 +973,7 @@
   {
    "repo_full_name": "grinev/opencode-telegram-bot",
    "path": null,
-   "stars": 1381,
+   "stars": 1382,
    "description": "OpenCode mobile client via Telegram: run and monitor AI coding tasks from your phone while everything runs locally on your machine. OpenCode V2 support.",
    "kind": "remote",
    "security_grade": "safe",
@@ -973,7 +983,7 @@
   {
    "repo_full_name": "banteg/takopi",
    "path": null,
-   "stars": 1059,
+   "stars": 1062,
    "description": "he just wants to help-pi!",
    "kind": "remote",
    "security_grade": "safe",
@@ -993,7 +1003,7 @@
   {
    "repo_full_name": "PleasePrompto/ductor",
    "path": null,
-   "stars": 468,
+   "stars": 467,
    "description": "Control Claude Code, Codex CLI and Gemini CLI from Telegram. Live streaming, persistent memory, cron jobs, webhooks, Docker sandboxing.",
    "kind": "remote",
    "security_grade": "safe",
@@ -1003,7 +1013,7 @@
   {
    "repo_full_name": "duckbugio/flock",
    "path": null,
-   "stars": 457,
+   "stars": 455,
    "description": "Autonomous AI dev-team bot",
    "kind": "remote",
    "security_grade": "safe",
@@ -1013,7 +1023,7 @@
   {
    "repo_full_name": "SouravBeraAkaSpeed/xiryn",
    "path": null,
-   "stars": 443,
+   "stars": 444,
    "description": "Xiryn — the open-source personal agent. Does everything Muse, Grok Bot and Dots do, on your own computer: each agent gets its own Linux desktop in Docker, any model with your keys, an encrypted vault, and control from Telegram.",
    "kind": "remote",
    "security_grade": "safe",
@@ -1053,7 +1063,7 @@
   {
    "repo_full_name": "emreturkmencom/antigravity-telegram-suite",
    "path": null,
-   "stars": 200,
+   "stars": 201,
    "description": "Antigravity Telegram bot — remote-control your AI agent via Telegram. Chat, switch models, orchestrate multi-agent workflows, and manage workspaces from your phone.",
    "kind": "remote",
    "security_grade": "safe",
@@ -1153,7 +1163,7 @@
   {
    "repo_full_name": "pavel-molyanov/telegram-ai-agent",
    "path": null,
-   "stars": 91,
+   "stars": 92,
    "description": "Generic Claude/Codex Telegram bot runtime",
    "kind": "remote",
    "security_grade": "safe",
@@ -1323,7 +1333,7 @@
   {
    "repo_full_name": "jsayubi/ccgram",
    "path": null,
-   "stars": 26,
+   "stars": 27,
    "description": "Control Claude Code from Telegram — remote notifications, permission approvals, and keystroke injection via Telegram bot",
    "kind": "remote",
    "security_grade": "caution",
@@ -1521,6 +1531,16 @@
    "license": "MIT"
   },
   {
+   "repo_full_name": "qwwiwi/codex-cli-telegram-plugin",
+   "path": null,
+   "stars": 7,
+   "description": "OpenAI Codex CLI as your personal agent in Telegram – a ready setup: autonomous work, parallel sessions, live status card, widgets, self-check. Built on the Codex app-server.",
+   "kind": "remote",
+   "security_grade": "caution",
+   "language": "TypeScript",
+   "license": "Apache-2.0"
+  },
+  {
    "repo_full_name": "azalio/claude-telegram-skill",
    "path": null,
    "stars": 6,
@@ -1549,16 +1569,6 @@
    "security_grade": "safe",
    "language": "JavaScript",
    "license": "MIT"
-  },
-  {
-   "repo_full_name": "qwwiwi/codex-cli-telegram-plugin",
-   "path": null,
-   "stars": 6,
-   "description": "OpenAI Codex CLI as your personal agent in Telegram – a ready setup: autonomous work, parallel sessions, live status card, widgets, self-check. Built on the Codex app-server.",
-   "kind": "remote",
-   "security_grade": "caution",
-   "language": "TypeScript",
-   "license": "Apache-2.0"
   },
   {
    "repo_full_name": "simontt88/thronglets",
@@ -1683,7 +1693,7 @@
   {
    "repo_full_name": "chigwell/telegram-mcp",
    "path": null,
-   "stars": 2106,
+   "stars": 2112,
    "description": "Telegram MCP server powered by Telethon to let MCP clients read chats, manage groups, and send/modify messages, media, contacts, and settings.",
    "kind": "framework",
    "security_grade": "safe",
@@ -1853,7 +1863,7 @@
   {
    "repo_full_name": "timoncool/telegram-api-mcp",
    "path": null,
-   "stars": 38,
+   "stars": 39,
    "description": "Ultimate Telegram Bot API MCP server — full v9.6 coverage, meta-mode, rate limiting, circuit breaker. TypeScript.",
    "kind": "framework",
    "security_grade": "safe",
@@ -2003,7 +2013,7 @@
   {
    "repo_full_name": "groupultra/telegram-search",
    "path": null,
-   "stars": 4158,
+   "stars": 4159,
    "description": "🔍 导出并模糊搜索 Telegram 聊天记录 | Export and fuzzy search your Telegram chat history",
    "kind": "utility",
    "security_grade": "safe",
@@ -2023,7 +2033,7 @@
   {
    "repo_full_name": "patheticGeek/torrent-aio-bot",
    "path": null,
-   "stars": 327,
+   "stars": 328,
    "description": "A bot for searching and downloading torrents easily with website and telegram bot",
    "kind": "utility",
    "security_grade": "safe",
@@ -2033,7 +2043,7 @@
   {
    "repo_full_name": "Priler/samurai",
    "path": null,
-   "stars": 309,
+   "stars": 308,
    "description": "Simple, yet effective auto-moderator bot for Telegram. With reports, logs, profanity filter, anti-spam AI, NSFW detection AI and more :3",
    "kind": "utility",
    "security_grade": "safe",
@@ -2543,7 +2553,7 @@
   {
    "repo_full_name": "UzStack/paycue",
    "path": null,
-   "stars": 12,
+   "stars": 13,
    "description": "💳 Telegram va Humo bot orqali to‘lovlarni avtomatlashtirishga mo‘ljallangan open-source servis — yuridik shaxssiz ham tez va oson integratsiyasiz to‘lovlarni qabul qiling.",
    "kind": "business",
    "security_grade": "caution",
