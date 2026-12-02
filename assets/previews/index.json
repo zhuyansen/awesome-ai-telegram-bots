@@ -29,6 +29,16 @@
   "file": "SouravBeraAkaSpeed__xiryn.jpg",
   "still": "SouravBeraAkaSpeed__xiryn.jpg"
  },
+ "edwardjones7/keepos": {
+  "repo": "edwardjones7/keepos",
+  "url": "https://raw.githubusercontent.com/edwardjones7/keepos/HEAD/brain-graph/docs/preview.jpg",
+  "alt": "A brain-shaped 3D graph of notes and links",
+  "score": 1.95,
+  "type": "image/jpeg",
+  "bytes": 216601,
+  "file": "edwardjones7__keepos.jpg",
+  "still": "edwardjones7__keepos.jpg"
+ },
  "helderpgoncalves/feedbot": {
   "repo": "helderpgoncalves/feedbot",
   "url": "https://raw.githubusercontent.com/helderpgoncalves/feedbot/HEAD/docs/assets/install.gif",

@@ -6,6 +6,7 @@ authors and stay under the license of the project they come from. To have one re
 
 | File | Project | License | Original |
 |---|---|---|---|
+| `edwardjones7__keepos.jpg` | [edwardjones7/keepos](https://github.com/edwardjones7/keepos) | MIT | [source](https://raw.githubusercontent.com/edwardjones7/keepos/HEAD/brain-graph/docs/preview.jpg) |
 | `EvilFreelancer__tgfake.jpg` | [EvilFreelancer/tgfake](https://github.com/EvilFreelancer/tgfake) | MIT | [source](https://raw.githubusercontent.com/EvilFreelancer/tgfake/HEAD/docs/assets/chat-page.png) |
 | `helderpgoncalves__feedbot.gif` | [helderpgoncalves/feedbot](https://github.com/helderpgoncalves/feedbot) | MIT | [source](https://raw.githubusercontent.com/helderpgoncalves/feedbot/HEAD/docs/assets/install.gif) |
 | `hlibsuslov__telegram-bot-ui.gif` | [hlibsuslov/telegram-bot-ui](https://github.com/hlibsuslov/telegram-bot-ui) | MIT | [source](https://raw.githubusercontent.com/hlibsuslov/telegram-bot-ui/HEAD/docs/assets/demo.gif) |
