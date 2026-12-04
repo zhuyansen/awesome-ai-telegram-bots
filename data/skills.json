@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03",
+ "generated": "2026-12-04",
  "source": "https://agentskillshub.top/best/telegram-bot/",
  "kinds": [
   {
@@ -43,7 +43,7 @@
   {
    "repo_full_name": "father-bot/chatgpt_telegram_bot",
    "path": null,
-   "stars": 5559,
+   "stars": 5560,
    "description": "💬 Telegram bot with ChatGPT & Claude Python-based, using OpenAI's API.",
    "kind": "assistant",
    "security_grade": "safe",
@@ -53,7 +53,7 @@
   {
    "repo_full_name": "tbxark/ChatGPT-Telegram-Workers",
    "path": null,
-   "stars": 3821,
+   "stars": 3826,
    "description": "Easily deploy your Telegram ChatGPT bot on Cloudflare Workers (or Vercel, Docker...).",
    "kind": "assistant",
    "security_grade": "safe",
@@ -93,7 +93,7 @@
   {
    "repo_full_name": "smixs/agent-second-brain",
    "path": null,
-   "stars": 516,
+   "stars": 515,
    "description": "An always-on second brain you talk to. Voice notes in Telegram → typed, linked knowledge in your Obsidian vault. Runs 24/7 on the Claude subscription you already have.",
    "kind": "assistant",
    "security_grade": "safe",
@@ -123,7 +123,7 @@
   {
    "repo_full_name": "Johnsheng1/cf-ai-TGbot",
    "path": null,
-   "stars": 384,
+   "stars": 382,
    "description": "CF-ai-TGbot is a customizable Telegram bot powered by Node.js, integrating Cloudflare AI Gateway for smart, context-aware conversations. 🌐🤖",
    "kind": "assistant",
    "security_grade": "safe",
@@ -153,7 +153,7 @@
   {
    "repo_full_name": "smixs/iva-agent",
    "path": null,
-   "stars": 317,
+   "stars": 318,
    "description": "AI assistant in Telegram that remembers everything and helps you run your life. Self-hosted in one command.",
    "kind": "assistant",
    "security_grade": "safe",
@@ -183,7 +183,7 @@
   {
    "repo_full_name": "14790897/tg-voice-ai",
    "path": null,
-   "stars": 242,
+   "stars": 241,
    "description": "telegram voice chat ai bot with image generate",
    "kind": "assistant",
    "security_grade": "safe",
@@ -203,7 +203,7 @@
   {
    "repo_full_name": "tpai/summary-gpt-bot",
    "path": null,
-   "stars": 234,
+   "stars": 235,
    "description": "An AI-powered text summarization Telegram bot that generates concise summaries of text, URLs, PDFs, and YouTube videos.",
    "kind": "assistant",
    "security_grade": "safe",
@@ -323,7 +323,7 @@
   {
    "repo_full_name": "Hamster-Prime/Smart_Group_Bot",
    "path": null,
-   "stars": 117,
+   "stars": 118,
    "description": "基于 LLM 的 Telegram 群聊智能管理机器人 — 智能决策、知识库 RAG、内容审查、贴纸学习、联网搜索、多层记忆架构",
    "kind": "assistant",
    "security_grade": "safe",
@@ -361,6 +361,16 @@
    "license": "MIT"
   },
   {
+   "repo_full_name": "LexiestLeszek/scrapeGPT",
+   "path": null,
+   "stars": 87,
+   "description": "ScrapeGPT is a RAG-based Telegram bot designed to scrape and analyze websites, then answer questions based on the scraped content. The bot utilizes Retrieval Augmented Generation and webscraping to return natural language answers to the user's queries.",
+   "kind": "assistant",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "Lifailon/openrouter-bot",
    "path": null,
    "stars": 87,
@@ -368,16 +378,6 @@
    "kind": "assistant",
    "security_grade": "safe",
    "language": "Go",
-   "license": "MIT"
-  },
-  {
-   "repo_full_name": "LexiestLeszek/scrapeGPT",
-   "path": null,
-   "stars": 86,
-   "description": "ScrapeGPT is a RAG-based Telegram bot designed to scrape and analyze websites, then answer questions based on the scraped content. The bot utilizes Retrieval Augmented Generation and webscraping to return natural language answers to the user's queries.",
-   "kind": "assistant",
-   "security_grade": "safe",
-   "language": "Python",
    "license": "MIT"
   },
   {
@@ -483,7 +483,7 @@
   {
    "repo_full_name": "jf3tt/chatgpt-telegram-bot",
    "path": null,
-   "stars": 62,
+   "stars": 61,
    "description": "Python telegram bot, which utilizes the OpenAI API for implementing GPT-4 and speech-to-text functionality. The bot handles text and voice input from users, transcribes voice input to text, and generates responses using GPT-4",
    "kind": "assistant",
    "security_grade": "safe",
@@ -511,6 +511,16 @@
    "license": "Apache-2.0"
   },
   {
+   "repo_full_name": "emingenc/telegramGPT",
+   "path": null,
+   "stars": 54,
+   "description": "step-by-step guide on creating your very own AI bot using Python, Telegram, and OpenAI GPT models.",
+   "kind": "assistant",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "GPL-3.0"
+  },
+  {
    "repo_full_name": "KonstantinVanov/Article-Assistant--RAG-Telegram-Bot",
    "path": null,
    "stars": 53,
@@ -529,16 +539,6 @@
    "security_grade": "safe",
    "language": "JavaScript",
    "license": "MIT"
-  },
-  {
-   "repo_full_name": "emingenc/telegramGPT",
-   "path": null,
-   "stars": 53,
-   "description": "step-by-step guide on creating your very own AI bot using Python, Telegram, and OpenAI GPT models.",
-   "kind": "assistant",
-   "security_grade": "safe",
-   "language": "Python",
-   "license": "GPL-3.0"
   },
   {
    "repo_full_name": "AlexTs10/ai-girlfriend-with-voice-telegram-bot",
@@ -963,7 +963,7 @@
   {
    "repo_full_name": "overwirehq/claude-code-telegram",
    "path": null,
-   "stars": 2836,
+   "stars": 2838,
    "description": "A powerful Telegram bot that provides remote access to Claude Code, enabling developers to interact with their projects from anywhere with full AI assistance and session persistence.",
    "kind": "remote",
    "security_grade": "safe",
@@ -973,7 +973,7 @@
   {
    "repo_full_name": "grinev/opencode-telegram-bot",
    "path": null,
-   "stars": 1388,
+   "stars": 1390,
    "description": "OpenCode mobile client via Telegram: run and monitor AI coding tasks from your phone while everything runs locally on your machine. OpenCode V2 support.",
    "kind": "remote",
    "security_grade": "safe",
@@ -983,7 +983,7 @@
   {
    "repo_full_name": "banteg/takopi",
    "path": null,
-   "stars": 1063,
+   "stars": 1064,
    "description": "he just wants to help-pi!",
    "kind": "remote",
    "security_grade": "safe",
@@ -1013,7 +1013,7 @@
   {
    "repo_full_name": "duckbugio/flock",
    "path": null,
-   "stars": 454,
+   "stars": 453,
    "description": "Autonomous AI dev-team bot",
    "kind": "remote",
    "security_grade": "safe",
@@ -1023,7 +1023,7 @@
   {
    "repo_full_name": "SouravBeraAkaSpeed/xiryn",
    "path": null,
-   "stars": 445,
+   "stars": 446,
    "description": "Xiryn — the open-source personal agent. Does everything Muse, Grok Bot and Dots do, on your own computer: each agent gets its own Linux desktop in Docker, any model with your keys, an encrypted vault, and control from Telegram.",
    "kind": "remote",
    "security_grade": "safe",
@@ -1093,7 +1093,7 @@
   {
    "repo_full_name": "k1p1l0/claude-telegram-supercharged",
    "path": null,
-   "stars": 147,
+   "stars": 148,
    "description": "Run Claude Code 24/7 from Telegram. Drop-in upgrade for the official plugin: voice notes both ways, a self-healing daemon, memory across restarts, and Agentic Mode (watch every tool call live). One-line install.",
    "kind": "remote",
    "security_grade": "safe",
@@ -1223,7 +1223,7 @@
   {
    "repo_full_name": "b1rdmania/ghostclaw",
    "path": null,
-   "stars": 65,
+   "stars": 64,
    "description": "an AI that lives on your computer and does stuff for you. Public beta. ",
    "kind": "remote",
    "security_grade": "safe",
@@ -1243,7 +1243,7 @@
   {
    "repo_full_name": "smixs/pi-durable-telegram",
    "path": null,
-   "stars": 59,
+   "stars": 60,
    "description": "Always-on durable pi agent on your server that you talk to in Telegram. Survives crashes and restarts, keeps history in SQLite. pi-durable Telegram gateway.",
    "kind": "remote",
    "security_grade": "safe",
@@ -1343,7 +1343,7 @@
   {
    "repo_full_name": "hlibsuslov/telegram-bot-ui",
    "path": null,
-   "stars": 23,
+   "stars": 25,
    "description": "UI/UX skill for the whole interface of a Telegram bot, for Claude Code, Codex, Cursor, Gemini CLI and Copilot: screens, texts, keyboards, navigation, states, streaming AI replies with Stop, HTML widgets, premium emoji, channel publishing and agent-operated bots, plus the local bot-ui Studio. Updated for every Bot API release.",
    "kind": "remote",
    "security_grade": "safe",
@@ -1693,7 +1693,7 @@
   {
    "repo_full_name": "aiogram/aiogram",
    "path": null,
-   "stars": 5958,
+   "stars": 5961,
    "description": "aiogram is a modern and fully asynchronous framework for Telegram Bot API written in Python using asyncio",
    "kind": "framework",
    "security_grade": "safe",
@@ -1703,7 +1703,7 @@
   {
    "repo_full_name": "chigwell/telegram-mcp",
    "path": null,
-   "stars": 2129,
+   "stars": 2137,
    "description": "Telegram MCP server powered by Telethon to let MCP clients read chats, manage groups, and send/modify messages, media, contacts, and settings.",
    "kind": "framework",
    "security_grade": "safe",
@@ -1893,7 +1893,7 @@
   {
    "repo_full_name": "EvilFreelancer/tgfake",
    "path": null,
-   "stars": 20,
+   "stars": 21,
    "description": "Offline Telegram Bot API for testing bots, Mini Apps and LLM integrations.",
    "kind": "framework",
    "security_grade": "safe",
@@ -2063,7 +2063,7 @@
   {
    "repo_full_name": "fabston/Telegram-Airdrop-Bot",
    "path": null,
-   "stars": 215,
+   "stars": 216,
    "description": "🎈 Manage your Telegram Airdrops on ERC-20, BEP-20 etc. tokens.",
    "kind": "utility",
    "security_grade": "safe",
@@ -2141,6 +2141,16 @@
    "license": "GPL-3.0"
   },
   {
+   "repo_full_name": "gth-ai/reclip-telegram-bot",
+   "path": null,
+   "stars": 58,
+   "description": "Self-hosted Telegram bot for downloading media from YouTube, TikTok, Instagram, and 1000+ sites. Powered by reclip + yt-dlp.",
+   "kind": "utility",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": null
+  },
+  {
    "repo_full_name": "vibe-with-me-tools/agent-reachout",
    "path": null,
    "stars": 58,
@@ -2149,16 +2159,6 @@
    "security_grade": "safe",
    "language": "TypeScript",
    "license": "MIT"
-  },
-  {
-   "repo_full_name": "gth-ai/reclip-telegram-bot",
-   "path": null,
-   "stars": 57,
-   "description": "Self-hosted Telegram bot for downloading media from YouTube, TikTok, Instagram, and 1000+ sites. Powered by reclip + yt-dlp.",
-   "kind": "utility",
-   "security_grade": "safe",
-   "language": "Python",
-   "license": null
   },
   {
    "repo_full_name": "sliday/telegram-ai-digest",
@@ -2213,7 +2213,7 @@
   {
    "repo_full_name": "belaytzev/Telebrief",
    "path": null,
-   "stars": 26,
+   "stars": 27,
    "description": "Personal digests from Telegram channels and chats: summarizes threads, extracts key points, and delivers a clean daily/weekly brief with links and context.",
    "kind": "utility",
    "security_grade": "safe",
@@ -2433,7 +2433,7 @@
   {
    "repo_full_name": "ilyarolf/AiogramShopBot",
    "path": null,
-   "stars": 258,
+   "stars": 259,
    "description": "Open-source Telegram e-commerce bot built with Aiogram 3 for selling digital and physical goods with crypto payments and referral system.",
    "kind": "business",
    "security_grade": "safe",
@@ -2473,7 +2473,7 @@
   {
    "repo_full_name": "bxdoan/airdrop-tools",
    "path": null,
-   "stars": 108,
+   "stars": 109,
    "description": "Airdrop tools for all telegram bot",
    "kind": "business",
    "security_grade": "safe",
@@ -2631,6 +2631,16 @@
    "license": "NOASSERTION"
   },
   {
+   "repo_full_name": "zooddd/tg-proxy-shop",
+   "path": null,
+   "stars": 7,
+   "description": "云海代理管理后台 YunHai Proxy Admin：开源 Telegram 代理自动售卖与多节点管理平台。机器人自助购买，SSH/Agent 自动部署 MTProto/SOCKS5 实例，Web 后台统一管理节点、套餐、用户、订单、代理与支付，含多渠道收款、全量审计与登录风控。An open-source Telegram proxy resale & multi-node admin panel: auto-sell bot, SSH/Agent auto node deployment, web console, multi payments and full audit. FastAPI + Vue3.",
+   "kind": "business",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "Arash-Mansourpour/ultimate-crypto-trading-bot",
    "path": null,
    "stars": 6,
@@ -2648,16 +2658,6 @@
    "kind": "business",
    "security_grade": "safe",
    "language": "TypeScript",
-   "license": "MIT"
-  },
-  {
-   "repo_full_name": "zooddd/tg-proxy-shop",
-   "path": null,
-   "stars": 6,
-   "description": "云海代理管理后台 YunHai Proxy Admin：开源 Telegram 代理自动售卖与多节点管理平台。机器人自助购买，SSH/Agent 自动部署 MTProto/SOCKS5 实例，Web 后台统一管理节点、套餐、用户、订单、代理与支付，含多渠道收款、全量审计与登录风控。An open-source Telegram proxy resale & multi-node admin panel: auto-sell bot, SSH/Agent auto node deployment, web console, multi payments and full audit. FastAPI + Vue3.",
-   "kind": "business",
-   "security_grade": "safe",
-   "language": "Python",
    "license": "MIT"
   },
   {
