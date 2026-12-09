@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08",
+ "generated": "2026-12-09",
  "source": "https://agentskillshub.top/best/telegram-bot/",
  "kinds": [
   {
@@ -53,7 +53,7 @@
   {
    "repo_full_name": "tbxark/ChatGPT-Telegram-Workers",
    "path": null,
-   "stars": 3829,
+   "stars": 3831,
    "description": "Easily deploy your Telegram ChatGPT bot on Cloudflare Workers (or Vercel, Docker...).",
    "kind": "assistant",
    "security_grade": "safe",
@@ -283,7 +283,7 @@
   {
    "repo_full_name": "Timmy-web/Poe-Telegram-Chatbot",
    "path": null,
-   "stars": 167,
+   "stars": 166,
    "description": "调用Poe官方API实现Telegram对话机器人，主要调用GPT-4和Claude-3-Opus模型。",
    "kind": "assistant",
    "security_grade": "safe",
@@ -293,7 +293,7 @@
   {
    "repo_full_name": "Kourva/AwesomeChatGPTBot",
    "path": null,
-   "stars": 157,
+   "stars": 156,
    "description": "Async pyTelegramBotAPI bot with a modular multi-provider layer, streaming, Cloudflare worker proxy, sessions, inline mode. Free, no API key.",
    "kind": "assistant",
    "security_grade": "safe",
@@ -323,7 +323,7 @@
   {
    "repo_full_name": "Hamster-Prime/Smart_Group_Bot",
    "path": null,
-   "stars": 120,
+   "stars": 119,
    "description": "基于 LLM 的 Telegram 群聊智能管理机器人 — 智能决策、知识库 RAG、内容审查、贴纸学习、联网搜索、多层记忆架构",
    "kind": "assistant",
    "security_grade": "safe",
@@ -963,7 +963,7 @@
   {
    "repo_full_name": "overwirehq/claude-code-telegram",
    "path": null,
-   "stars": 2842,
+   "stars": 2844,
    "description": "A powerful Telegram bot that provides remote access to Claude Code, enabling developers to interact with their projects from anywhere with full AI assistance and session persistence.",
    "kind": "remote",
    "security_grade": "safe",
@@ -973,7 +973,7 @@
   {
    "repo_full_name": "grinev/opencode-telegram-bot",
    "path": null,
-   "stars": 1395,
+   "stars": 1399,
    "description": "OpenCode mobile client via Telegram: run and monitor AI coding tasks from your phone while everything runs locally on your machine. OpenCode V2 support.",
    "kind": "remote",
    "security_grade": "safe",
@@ -993,7 +993,7 @@
   {
    "repo_full_name": "hanxiao/claudecode-telegram",
    "path": null,
-   "stars": 611,
+   "stars": 612,
    "description": "Telegram bridge for Claude Code",
    "kind": "remote",
    "security_grade": "safe",
@@ -1003,7 +1003,7 @@
   {
    "repo_full_name": "PleasePrompto/ductor",
    "path": null,
-   "stars": 466,
+   "stars": 467,
    "description": "Control Claude Code, Codex CLI and Gemini CLI from Telegram. Live streaming, persistent memory, cron jobs, webhooks, Docker sandboxing.",
    "kind": "remote",
    "security_grade": "safe",
@@ -1063,7 +1063,7 @@
   {
    "repo_full_name": "emreturkmencom/antigravity-telegram-suite",
    "path": null,
-   "stars": 202,
+   "stars": 203,
    "description": "Antigravity Telegram bot — remote-control your AI agent via Telegram. Chat, switch models, orchestrate multi-agent workflows, and manage workspaces from your phone.",
    "kind": "remote",
    "security_grade": "safe",
@@ -1133,7 +1133,7 @@
   {
    "repo_full_name": "permgps/herdr-telegram-agents",
    "path": null,
-   "stars": 98,
+   "stars": 99,
    "description": "Drive your coding agents from Telegram like from the terminal. A topic per agent, live status in the topic icon, two-way chat with inline buttons for choices.",
    "kind": "remote",
    "security_grade": "safe",
@@ -1341,6 +1341,16 @@
    "license": "MIT"
   },
   {
+   "repo_full_name": "Zulut30/premium-telegram-emoji",
+   "path": null,
+   "stars": 23,
+   "description": "Verified Telegram custom emoji catalog and portable Agent Skill. Meaning-aware selection, stable application styles, Windows/macOS/Linux.",
+   "kind": "remote",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": null
+  },
+  {
    "repo_full_name": "petrludwig-collab/Agent2Telegram",
    "path": null,
    "stars": 23,
@@ -1349,16 +1359,6 @@
    "security_grade": "safe",
    "language": "Python",
    "license": "MIT"
-  },
-  {
-   "repo_full_name": "Zulut30/premium-telegram-emoji",
-   "path": null,
-   "stars": 22,
-   "description": "Verified Telegram custom emoji catalog and portable Agent Skill. Meaning-aware selection, stable application styles, Windows/macOS/Linux.",
-   "kind": "remote",
-   "security_grade": "safe",
-   "language": "Python",
-   "license": null
   },
   {
    "repo_full_name": "WireCatLabs/tg-cli",
@@ -1693,7 +1693,7 @@
   {
    "repo_full_name": "chigwell/telegram-mcp",
    "path": null,
-   "stars": 2196,
+   "stars": 2208,
    "description": "Telegram MCP server powered by Telethon to let MCP clients read chats, manage groups, and send/modify messages, media, contacts, and settings.",
    "kind": "framework",
    "security_grade": "safe",
@@ -1713,7 +1713,7 @@
   {
    "repo_full_name": "dryeab/mcp-telegram",
    "path": null,
-   "stars": 255,
+   "stars": 254,
    "description": "MCP Server for Telegram",
    "kind": "framework",
    "security_grade": "safe",
@@ -1794,7 +1794,7 @@
    "repo_full_name": "serejaris/telegram-skills",
    "path": null,
    "stars": 56,
-   "description": "Agent Skills for Claude Code, Codex and Cursor to build Telegram bots on Bot API 10.5: rich messages, streaming AI replies, HTML widgets, polls, Mini Apps, Telegram Stars payments, stickers, bot operations.",
+   "description": "Agent Skills for Claude Code, Codex & Cursor (Telegram Bot API 10.5): rich messages, HTML widgets, polls, streaming, Mini Apps, Stars. Скиллы для Telegram-ботов на русском",
    "kind": "framework",
    "security_grade": "safe",
    "language": "Python",
@@ -1916,7 +1916,7 @@
    "stars": 14,
    "description": "🦅 Fast, async Python framework for Telegram Bot API 10.5 & Native MTProto 2.0 (bots & userbots) — HybridAdapter, Rust crypto (shircrypt), FSM & AI-native llms.txt.",
    "kind": "framework",
-   "security_grade": "unknown",
+   "security_grade": "caution",
    "language": "Python",
    "license": "MIT"
   },
@@ -2363,7 +2363,7 @@
   {
    "repo_full_name": "LlmKira/Alice",
    "path": null,
-   "stars": 98,
+   "stars": 100,
    "description": "✨ An autonomous digital companion — pressure field engine + Telegram userbot /  Infinite Axis Utility Systems",
    "kind": "fun",
    "security_grade": "caution",
@@ -2383,7 +2383,7 @@
   {
    "repo_full_name": "turmyshevd/openclawgotchi",
    "path": null,
-   "stars": 54,
+   "stars": 55,
    "description": "(▰˘◡˘▰) - AI Tamagotchi on Raspberry Pi. Agentic life-form with an E-Ink face",
    "kind": "fun",
    "security_grade": "safe",
@@ -2473,7 +2473,7 @@
   {
    "repo_full_name": "ButaiKirin/MaiMaiBot",
    "path": null,
-   "stars": 128,
+   "stars": 129,
    "description": "A Telegram bot that calls the McDonald's MCP tools via Streamable HTTP.",
    "kind": "business",
    "security_grade": "caution",
