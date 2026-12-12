@@ -43,7 +43,7 @@
   {
    "repo_full_name": "father-bot/chatgpt_telegram_bot",
    "path": null,
-   "stars": 5560,
+   "stars": 5559,
    "description": "💬 Telegram bot with ChatGPT & Claude Python-based, using OpenAI's API.",
    "kind": "assistant",
    "security_grade": "safe",
@@ -83,7 +83,7 @@
   {
    "repo_full_name": "V-know/ChatGPT-Telegram-Bot",
    "path": null,
-   "stars": 646,
+   "stars": 647,
    "description": "A Telegram bot with a silky smooth AI experience. UI enabled.",
    "kind": "assistant",
    "security_grade": "safe",
@@ -163,7 +163,7 @@
   {
    "repo_full_name": "pyfbsdk59/Flask-ChatGPT-TelegramBot-Vercel",
    "path": null,
-   "stars": 304,
+   "stars": 303,
    "description": "一個Flask ChatGPT TelegramBot快速建置於平台Vercel。",
    "kind": "assistant",
    "security_grade": "safe",
@@ -293,7 +293,7 @@
   {
    "repo_full_name": "Kourva/AwesomeChatGPTBot",
    "path": null,
-   "stars": 156,
+   "stars": 157,
    "description": "Async pyTelegramBotAPI bot with a modular multi-provider layer, streaming, Cloudflare worker proxy, sessions, inline mode. Free, no API key.",
    "kind": "assistant",
    "security_grade": "safe",
@@ -423,7 +423,7 @@
   {
    "repo_full_name": "tusharhero/aitelegrambot",
    "path": null,
-   "stars": 75,
+   "stars": 76,
    "description": "aitelegrambot is a telegram bot which uses Ollama as its backend.",
    "kind": "assistant",
    "security_grade": "safe",
@@ -973,7 +973,7 @@
   {
    "repo_full_name": "grinev/opencode-telegram-bot",
    "path": null,
-   "stars": 1403,
+   "stars": 1404,
    "description": "OpenCode mobile client via Telegram: run and monitor AI coding tasks from your phone while everything runs locally on your machine. OpenCode V2 support.",
    "kind": "remote",
    "security_grade": "safe",
@@ -983,7 +983,7 @@
   {
    "repo_full_name": "banteg/takopi",
    "path": null,
-   "stars": 1068,
+   "stars": 1070,
    "description": "he just wants to help-pi!",
    "kind": "remote",
    "security_grade": "safe",
@@ -1003,7 +1003,7 @@
   {
    "repo_full_name": "PleasePrompto/ductor",
    "path": null,
-   "stars": 467,
+   "stars": 468,
    "description": "Control Claude Code, Codex CLI and Gemini CLI from Telegram. Live streaming, persistent memory, cron jobs, webhooks, Docker sandboxing.",
    "kind": "remote",
    "security_grade": "safe",
@@ -1163,7 +1163,7 @@
   {
    "repo_full_name": "0xtbug/telbot",
    "path": null,
-   "stars": 90,
+   "stars": 91,
    "description": "Go-based tool for managing Telkomsel accounts via Telegram Bot, Terminal CLI, or MCP Server (for AI agents).",
    "kind": "remote",
    "security_grade": "caution",
@@ -1541,6 +1541,16 @@
    "license": "MIT"
   },
   {
+   "repo_full_name": "edwardjones7/keepos",
+   "path": null,
+   "stars": 6,
+   "description": "An always-on personal AI agent that lives in your Obsidian vault: headless Claude Code, specialist agents with their own memory, scheduled jobs, a live browser handoff and a dashboard.",
+   "kind": "remote",
+   "security_grade": "unsafe",
+   "language": "TypeScript",
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "ortegarod/openclaw-vps-deploy",
    "path": null,
    "stars": 6,
@@ -1631,16 +1641,6 @@
    "license": "Apache-2.0"
   },
   {
-   "repo_full_name": "edwardjones7/keepos",
-   "path": null,
-   "stars": 5,
-   "description": "An always-on personal AI agent that lives in your Obsidian vault: headless Claude Code, specialist agents with their own memory, scheduled jobs, a live browser handoff and a dashboard.",
-   "kind": "remote",
-   "security_grade": "unsafe",
-   "language": "TypeScript",
-   "license": "MIT"
-  },
-  {
    "repo_full_name": "helderpgoncalves/feedbot",
    "path": null,
    "stars": 5,
@@ -1693,7 +1693,7 @@
   {
    "repo_full_name": "chigwell/telegram-mcp",
    "path": null,
-   "stars": 2225,
+   "stars": 2233,
    "description": "Telegram MCP server powered by Telethon to let MCP clients read chats, manage groups, and send/modify messages, media, contacts, and settings.",
    "kind": "framework",
    "security_grade": "safe",
@@ -2023,7 +2023,7 @@
   {
    "repo_full_name": "groupultra/telegram-search",
    "path": null,
-   "stars": 4162,
+   "stars": 4161,
    "description": "🔍 导出并模糊搜索 Telegram 聊天记录 | Export and fuzzy search your Telegram chat history",
    "kind": "utility",
    "security_grade": "safe",
@@ -2193,7 +2193,7 @@
   {
    "repo_full_name": "Derrors/reelay",
    "path": null,
-   "stars": 41,
+   "stars": 49,
    "description": "自托管的 Telegram → 115 网盘自动转存：AI 识别分享链接，审批后转存并按 Jellyfin/Emby 规范整理入库",
    "kind": "utility",
    "security_grade": "safe",
@@ -2213,7 +2213,7 @@
   {
    "repo_full_name": "belaytzev/Telebrief",
    "path": null,
-   "stars": 27,
+   "stars": 28,
    "description": "Personal digests from Telegram channels and chats: summarizes threads, extracts key points, and delivers a clean daily/weekly brief with links and context.",
    "kind": "utility",
    "security_grade": "safe",
