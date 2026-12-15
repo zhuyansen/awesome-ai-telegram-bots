@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13",
+ "generated": "2026-12-15",
  "source": "https://agentskillshub.top/best/telegram-bot/",
  "kinds": [
   {
@@ -53,7 +53,7 @@
   {
    "repo_full_name": "tbxark/ChatGPT-Telegram-Workers",
    "path": null,
-   "stars": 3830,
+   "stars": 3829,
    "description": "Easily deploy your Telegram ChatGPT bot on Cloudflare Workers (or Vercel, Docker...).",
    "kind": "assistant",
    "security_grade": "safe",
@@ -973,7 +973,7 @@
   {
    "repo_full_name": "grinev/opencode-telegram-bot",
    "path": null,
-   "stars": 1404,
+   "stars": 1405,
    "description": "OpenCode mobile client via Telegram: run and monitor AI coding tasks from your phone while everything runs locally on your machine. OpenCode V2 support.",
    "kind": "remote",
    "security_grade": "safe",
@@ -1023,7 +1023,7 @@
   {
    "repo_full_name": "SouravBeraAkaSpeed/xiryn",
    "path": null,
-   "stars": 449,
+   "stars": 450,
    "description": "Xiryn — the open-source personal agent. Does everything Muse, Grok Bot and Dots do, on your own computer: each agent gets its own Linux desktop in Docker, any model with your keys, an encrypted vault, and control from Telegram.",
    "kind": "remote",
    "security_grade": "safe",
@@ -1063,7 +1063,7 @@
   {
    "repo_full_name": "emreturkmencom/antigravity-telegram-suite",
    "path": null,
-   "stars": 204,
+   "stars": 205,
    "description": "Antigravity Telegram bot — remote-control your AI agent via Telegram. Chat, switch models, orchestrate multi-agent workflows, and manage workspaces from your phone.",
    "kind": "remote",
    "security_grade": "safe",
@@ -1103,7 +1103,7 @@
   {
    "repo_full_name": "terranc/claude-telegram-bot-bridge",
    "path": null,
-   "stars": 138,
+   "stars": 137,
    "description": "A lightweight Telegram bot that bridges Claude Code to any local folder, with autostart support for remote mobile development.",
    "kind": "remote",
    "security_grade": "caution",
@@ -1321,6 +1321,16 @@
    "license": "MIT"
   },
   {
+   "repo_full_name": "hlibsuslov/telegram-bot-ui",
+   "path": null,
+   "stars": 27,
+   "description": "UI/UX skill for the whole interface of a Telegram bot, for Claude Code, Codex, Cursor, Gemini CLI and Copilot: screens, texts, keyboards, navigation, states, streaming AI replies with Stop, HTML widgets, premium emoji, channel publishing and agent-operated bots, plus the local bot-ui Studio. Updated for every Bot API release.",
+   "kind": "remote",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "jsayubi/ccgram",
    "path": null,
    "stars": 27,
@@ -1331,19 +1341,9 @@
    "license": "MIT"
   },
   {
-   "repo_full_name": "hlibsuslov/telegram-bot-ui",
-   "path": null,
-   "stars": 26,
-   "description": "UI/UX skill for the whole interface of a Telegram bot, for Claude Code, Codex, Cursor, Gemini CLI and Copilot: screens, texts, keyboards, navigation, states, streaming AI replies with Stop, HTML widgets, premium emoji, channel publishing and agent-operated bots, plus the local bot-ui Studio. Updated for every Bot API release.",
-   "kind": "remote",
-   "security_grade": "safe",
-   "language": "Python",
-   "license": "MIT"
-  },
-  {
    "repo_full_name": "Zulut30/premium-telegram-emoji",
    "path": null,
-   "stars": 24,
+   "stars": 25,
    "description": "Verified Telegram custom emoji catalog and portable Agent Skill. Meaning-aware selection, stable application styles, Windows/macOS/Linux.",
    "kind": "remote",
    "security_grade": "safe",
@@ -1353,7 +1353,7 @@
   {
    "repo_full_name": "petrludwig-collab/Agent2Telegram",
    "path": null,
-   "stars": 24,
+   "stars": 25,
    "description": "Connect a coding agent (Claude Code, Codex, Antigravity) to Telegram. Dependency-free, robust, secure.",
    "kind": "remote",
    "security_grade": "safe",
@@ -1683,7 +1683,7 @@
   {
    "repo_full_name": "aiogram/aiogram",
    "path": null,
-   "stars": 5973,
+   "stars": 5975,
    "description": "aiogram is a modern and fully asynchronous framework for Telegram Bot API written in Python using asyncio",
    "kind": "framework",
    "security_grade": "safe",
@@ -1693,7 +1693,7 @@
   {
    "repo_full_name": "chigwell/telegram-mcp",
    "path": null,
-   "stars": 2237,
+   "stars": 2242,
    "description": "Telegram MCP server powered by Telethon to let MCP clients read chats, manage groups, and send/modify messages, media, contacts, and settings.",
    "kind": "framework",
    "security_grade": "safe",
@@ -1781,6 +1781,16 @@
    "license": "MIT"
   },
   {
+   "repo_full_name": "serejaris/telegram-skills",
+   "path": null,
+   "stars": 60,
+   "description": "Telegram Bot API 10.5 skills for Claude Code & Codex. Скиллы для Telegram-ботов: виджеты, rich-сообщения, опросы, Mini Apps, Stars",
+   "kind": "framework",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "TamilBots/TamiliniMusic",
    "path": null,
    "stars": 59,
@@ -1789,16 +1799,6 @@
    "security_grade": "safe",
    "language": "Python",
    "license": "GPL-3.0"
-  },
-  {
-   "repo_full_name": "serejaris/telegram-skills",
-   "path": null,
-   "stars": 59,
-   "description": "Telegram Bot API 10.5 skills for Claude Code & Codex. Скиллы для Telegram-ботов: виджеты, rich-сообщения, опросы, Mini Apps, Stars",
-   "kind": "framework",
-   "security_grade": "safe",
-   "language": "Python",
-   "license": "MIT"
   },
   {
    "repo_full_name": "realkarych/aioplate",
@@ -1883,7 +1883,7 @@
   {
    "repo_full_name": "EvilFreelancer/tgfake",
    "path": null,
-   "stars": 21,
+   "stars": 22,
    "description": "Offline Telegram Bot API for testing bots, Mini Apps and LLM integrations.",
    "kind": "framework",
    "security_grade": "safe",
@@ -1919,6 +1919,16 @@
    "security_grade": "caution",
    "language": "Python",
    "license": "MIT"
+  },
+  {
+   "repo_full_name": "keyvanarasteh/workers-lab",
+   "path": null,
+   "stars": 14,
+   "description": "Open-source lab for building secure Telegram bots on Cloudflare Workers and Telegram Serverless",
+   "kind": "framework",
+   "security_grade": "safe",
+   "language": "TypeScript",
+   "license": "Apache-2.0"
   },
   {
    "repo_full_name": "TheOpenPrimary/giskard",
@@ -2023,7 +2033,7 @@
   {
    "repo_full_name": "groupultra/telegram-search",
    "path": null,
-   "stars": 4160,
+   "stars": 4163,
    "description": "🔍 导出并模糊搜索 Telegram 聊天记录 | Export and fuzzy search your Telegram chat history",
    "kind": "utility",
    "security_grade": "safe",
@@ -2063,7 +2073,7 @@
   {
    "repo_full_name": "fabston/Telegram-Airdrop-Bot",
    "path": null,
-   "stars": 216,
+   "stars": 215,
    "description": "🎈 Manage your Telegram Airdrops on ERC-20, BEP-20 etc. tokens.",
    "kind": "utility",
    "security_grade": "safe",
@@ -2133,7 +2143,7 @@
   {
    "repo_full_name": "Derrors/reelay",
    "path": null,
-   "stars": 68,
+   "stars": 82,
    "description": "自托管的 Telegram → 115 网盘自动转存：AI 识别分享链接，审批后转存并按 Jellyfin/Emby 规范整理入库",
    "kind": "utility",
    "security_grade": "safe",
@@ -2493,7 +2503,7 @@
   {
    "repo_full_name": "kaiserern/Kaiser.charon",
    "path": null,
-   "stars": 80,
+   "stars": 81,
    "description": "Solana pump.fun trading bot — Telegram-driven screening, strategy gates, LLM entry selection, Jupiter execution. Fork of yunus-0x/charon.",
    "kind": "business",
    "security_grade": "caution",
@@ -2523,7 +2533,7 @@
   {
    "repo_full_name": "Opselon/ForexTradingBot",
    "path": null,
-   "stars": 64,
+   "stars": 65,
    "description": "ForexSignalBot is an advanced, AI-driven Telegram bot meticulously engineered for the Forex market. It delivers real-time, high-precision trading signals, aggregates intelligent market news, and features an integrated auto-forwarder for seamless execution with trading clients. Built on .NET 9 with Clean Architecture and Domain-Driven Design",
    "kind": "business",
    "security_grade": "caution",
@@ -2563,7 +2573,7 @@
   {
    "repo_full_name": "Awaisali36/stock-analysis-telegram-bot",
    "path": null,
-   "stars": 13,
+   "stars": 14,
    "description": "📈 Telegram bot that delivers comprehensive US stock analysis combining real-time technical data, AI-powered news sentiment, and fundamental metrics. Get dual-timeframe recommendations for day trading and long-term investing.",
    "kind": "business",
    "security_grade": "safe",
