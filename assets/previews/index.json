@@ -69,6 +69,16 @@
   "file": "imkofty__Hermuse.jpg",
   "still": "imkofty__Hermuse.jpg"
  },
+ "metawka/tg-bot-ultra-skill": {
+  "repo": "metawka/tg-bot-ultra-skill",
+  "url": "https://raw.githubusercontent.com/metawka/tg-bot-ultra-skill/HEAD/docs/screenshots/search.png",
+  "alt": "Search results",
+  "score": 1.85,
+  "type": "image/png",
+  "bytes": 19474,
+  "file": "metawka__tg-bot-ultra-skill.jpg",
+  "still": "metawka__tg-bot-ultra-skill.jpg"
+ },
  "ortegarod/openclaw-vps-deploy": {
   "repo": "ortegarod/openclaw-vps-deploy",
   "url": "https://raw.githubusercontent.com/ortegarod/openclaw-vps-deploy/HEAD/assets/first-reply.jpg",
