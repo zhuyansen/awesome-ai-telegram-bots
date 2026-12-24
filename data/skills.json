@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23",
+ "generated": "2026-12-24",
  "source": "https://agentskillshub.top/best/telegram-bot/",
  "kinds": [
   {
@@ -43,7 +43,7 @@
   {
    "repo_full_name": "father-bot/chatgpt_telegram_bot",
    "path": null,
-   "stars": 5557,
+   "stars": 5558,
    "description": "💬 Telegram bot with ChatGPT & Claude Python-based, using OpenAI's API.",
    "kind": "assistant",
    "security_grade": "safe",
@@ -53,7 +53,7 @@
   {
    "repo_full_name": "tbxark/ChatGPT-Telegram-Workers",
    "path": null,
-   "stars": 3830,
+   "stars": 3831,
    "description": "Easily deploy your Telegram ChatGPT bot on Cloudflare Workers (or Vercel, Docker...).",
    "kind": "assistant",
    "security_grade": "safe",
@@ -123,7 +123,7 @@
   {
    "repo_full_name": "Johnsheng1/cf-ai-TGbot",
    "path": null,
-   "stars": 379,
+   "stars": 380,
    "description": "CF-ai-TGbot is a customizable Telegram bot powered by Node.js, integrating Cloudflare AI Gateway for smart, context-aware conversations. 🌐🤖",
    "kind": "assistant",
    "security_grade": "safe",
@@ -511,6 +511,16 @@
    "license": "GPL-3.0"
   },
   {
+   "repo_full_name": "tuuject/surowan",
+   "path": null,
+   "stars": 55,
+   "description": "基于 Agent 的 AI 驱动 Telegram Bot「塑料碗」",
+   "kind": "assistant",
+   "security_grade": "safe",
+   "language": "TypeScript",
+   "license": "Apache-2.0"
+  },
+  {
    "repo_full_name": "vladislav-bordiug/ChatGPT_DALL_E_StableDiffusion_Telegram_Bot",
    "path": null,
    "stars": 55,
@@ -518,16 +528,6 @@
    "kind": "assistant",
    "security_grade": "caution",
    "language": "Python",
-   "license": "Apache-2.0"
-  },
-  {
-   "repo_full_name": "tuuject/surowan",
-   "path": null,
-   "stars": 54,
-   "description": "基于 Agent 的 AI 驱动 Telegram Bot「塑料碗」",
-   "kind": "assistant",
-   "security_grade": "safe",
-   "language": "TypeScript",
    "license": "Apache-2.0"
   },
   {
@@ -963,7 +963,7 @@
   {
    "repo_full_name": "overwirehq/claude-code-telegram",
    "path": null,
-   "stars": 2847,
+   "stars": 2848,
    "description": "A powerful Telegram bot that provides remote access to Claude Code, enabling developers to interact with their projects from anywhere with full AI assistance and session persistence.",
    "kind": "remote",
    "security_grade": "safe",
@@ -973,7 +973,7 @@
   {
    "repo_full_name": "grinev/opencode-telegram-bot",
    "path": null,
-   "stars": 1407,
+   "stars": 1409,
    "description": "OpenCode mobile client via Telegram: run and monitor AI coding tasks from your phone while everything runs locally on your machine. OpenCode V2 support.",
    "kind": "remote",
    "security_grade": "safe",
@@ -983,7 +983,7 @@
   {
    "repo_full_name": "banteg/takopi",
    "path": null,
-   "stars": 1071,
+   "stars": 1072,
    "description": "he just wants to help-pi!",
    "kind": "remote",
    "security_grade": "safe",
@@ -1053,7 +1053,7 @@
   {
    "repo_full_name": "six-ddc/ccbot",
    "path": null,
-   "stars": 279,
+   "stars": 278,
    "description": "Telegram ↔ tmux bridge for Claude Code: 1 topic = 1 window = 1 session",
    "kind": "remote",
    "security_grade": "safe",
@@ -1163,7 +1163,7 @@
   {
    "repo_full_name": "0xtbug/telbot",
    "path": null,
-   "stars": 92,
+   "stars": 93,
    "description": "Go-based tool for managing Telkomsel accounts via Telegram Bot, Terminal CLI, or MCP Server (for AI agents).",
    "kind": "remote",
    "security_grade": "caution",
@@ -1193,7 +1193,7 @@
   {
    "repo_full_name": "littlebearapps/untether",
    "path": null,
-   "stars": 81,
+   "stars": 82,
    "description": "Run your coding agents from Telegram. A bridge for Claude Code, Codex, OpenCode, Pi and Antigravity CLI: send tasks by text or voice, watch them work and approve changes from your phone.",
    "kind": "remote",
    "security_grade": "safe",
@@ -1214,11 +1214,11 @@
    "repo_full_name": "Jeffrey0117/ClaudeBot",
    "path": null,
    "stars": 65,
-   "description": "手機上的 Claude Code 指揮中心。Telegram 機器人，有外掛、多 bot、佇列與串流回覆。",
+   "description": "A Telegram bot that runs Claude Code on your own computer from your phone: plugins, several bots, a queue, streamed replies. 手機上的 Claude Code 指揮中心。",
    "kind": "remote",
    "security_grade": "safe",
    "language": "TypeScript",
-   "license": null
+   "license": "MIT"
   },
   {
    "repo_full_name": "suzuke/AgEnD",
@@ -1683,7 +1683,7 @@
   {
    "repo_full_name": "aiogram/aiogram",
    "path": null,
-   "stars": 5978,
+   "stars": 5979,
    "description": "aiogram is a modern and fully asynchronous framework for Telegram Bot API written in Python using asyncio",
    "kind": "framework",
    "security_grade": "safe",
@@ -1693,7 +1693,7 @@
   {
    "repo_full_name": "chigwell/telegram-mcp",
    "path": null,
-   "stars": 2288,
+   "stars": 2293,
    "description": "Telegram MCP server powered by Telethon to let MCP clients read chats, manage groups, and send/modify messages, media, contacts, and settings.",
    "kind": "framework",
    "security_grade": "safe",
@@ -2043,7 +2043,7 @@
   {
    "repo_full_name": "groupultra/telegram-search",
    "path": null,
-   "stars": 4164,
+   "stars": 4163,
    "description": "🔍 导出并模糊搜索 Telegram 聊天记录 | Export and fuzzy search your Telegram chat history",
    "kind": "utility",
    "security_grade": "safe",
@@ -2073,7 +2073,7 @@
   {
    "repo_full_name": "Priler/samurai",
    "path": null,
-   "stars": 309,
+   "stars": 310,
    "description": "Simple, yet effective auto-moderator bot for Telegram. With reports, logs, profanity filter, anti-spam AI, NSFW detection AI and more :3",
    "kind": "utility",
    "security_grade": "safe",
@@ -2093,7 +2093,7 @@
   {
    "repo_full_name": "akynazh/tg-search-bot",
    "path": null,
-   "stars": 203,
+   "stars": 202,
    "description": "A smart AI telegram bot for searching and auto-saving.",
    "kind": "utility",
    "security_grade": "safe",
