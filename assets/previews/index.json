@@ -9,6 +9,16 @@
   "file": "EvilFreelancer__tgfake.jpg",
   "still": "EvilFreelancer__tgfake.jpg"
  },
+ "Fractera/web4-node-starter-kit": {
+  "repo": "Fractera/web4-node-starter-kit",
+  "url": "https://raw.githubusercontent.com/Fractera/web4-node-starter-kit/main/public/video/git-fork.gif",
+  "alt": "Fork Fractera on GitHub",
+  "score": 1.85,
+  "type": "image/gif",
+  "bytes": 238343,
+  "file": "Fractera__web4-node-starter-kit.gif",
+  "still": "Fractera__web4-node-starter-kit.jpg"
+ },
  "HNF-FRN/Reel-watcher-telegram-Agent": {
   "repo": "HNF-FRN/Reel-watcher-telegram-Agent",
   "url": "https://raw.githubusercontent.com/HNF-FRN/Reel-watcher-telegram-Agent/HEAD/docs/assets/chat-demo.gif",

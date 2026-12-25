@@ -8,6 +8,7 @@ authors and stay under the license of the project they come from. To have one re
 |---|---|---|---|
 | `edwardjones7__keepos.jpg` | [edwardjones7/keepos](https://github.com/edwardjones7/keepos) | MIT | [source](https://raw.githubusercontent.com/edwardjones7/keepos/HEAD/brain-graph/docs/preview.jpg) |
 | `EvilFreelancer__tgfake.jpg` | [EvilFreelancer/tgfake](https://github.com/EvilFreelancer/tgfake) | MIT | [source](https://raw.githubusercontent.com/EvilFreelancer/tgfake/HEAD/docs/assets/chat-page.png) |
+| `Fractera__web4-node-starter-kit.gif` | [Fractera/web4-node-starter-kit](https://github.com/Fractera/web4-node-starter-kit) | MIT | [source](https://raw.githubusercontent.com/Fractera/web4-node-starter-kit/main/public/video/git-fork.gif) |
 | `helderpgoncalves__feedbot.gif` | [helderpgoncalves/feedbot](https://github.com/helderpgoncalves/feedbot) | MIT | [source](https://raw.githubusercontent.com/helderpgoncalves/feedbot/HEAD/docs/assets/install.gif) |
 | `hlibsuslov__telegram-bot-ui.gif` | [hlibsuslov/telegram-bot-ui](https://github.com/hlibsuslov/telegram-bot-ui) | MIT | [source](https://raw.githubusercontent.com/hlibsuslov/telegram-bot-ui/HEAD/docs/assets/demo.gif) |
 | `HNF-FRN__Reel-watcher-telegram-Agent.gif` | [HNF-FRN/Reel-watcher-telegram-Agent](https://github.com/HNF-FRN/Reel-watcher-telegram-Agent) | MIT | [source](https://raw.githubusercontent.com/HNF-FRN/Reel-watcher-telegram-Agent/HEAD/docs/assets/chat-demo.gif) |
