@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25",
+ "generated": "2026-12-26",
  "source": "https://agentskillshub.top/best/telegram-bot/",
  "kinds": [
   {
@@ -43,7 +43,7 @@
   {
    "repo_full_name": "father-bot/chatgpt_telegram_bot",
    "path": null,
-   "stars": 5558,
+   "stars": 5560,
    "description": "💬 Telegram bot with ChatGPT & Claude Python-based, using OpenAI's API.",
    "kind": "assistant",
    "security_grade": "safe",
@@ -93,7 +93,7 @@
   {
    "repo_full_name": "smixs/agent-second-brain",
    "path": null,
-   "stars": 544,
+   "stars": 545,
    "description": "An always-on second brain you talk to. Voice notes in Telegram → typed, linked knowledge in your Obsidian vault. Runs 24/7 on the Claude subscription you already have.",
    "kind": "assistant",
    "security_grade": "safe",
@@ -123,7 +123,7 @@
   {
    "repo_full_name": "Johnsheng1/cf-ai-TGbot",
    "path": null,
-   "stars": 380,
+   "stars": 379,
    "description": "CF-ai-TGbot is a customizable Telegram bot powered by Node.js, integrating Cloudflare AI Gateway for smart, context-aware conversations. 🌐🤖",
    "kind": "assistant",
    "security_grade": "safe",
@@ -283,7 +283,7 @@
   {
    "repo_full_name": "Timmy-web/Poe-Telegram-Chatbot",
    "path": null,
-   "stars": 166,
+   "stars": 165,
    "description": "调用Poe官方API实现Telegram对话机器人，主要调用GPT-4和Claude-3-Opus模型。",
    "kind": "assistant",
    "security_grade": "safe",
@@ -531,6 +531,16 @@
    "license": "GPL-3.0"
   },
   {
+   "repo_full_name": "AlexTs10/ai-girlfriend-with-voice-telegram-bot",
+   "path": null,
+   "stars": 53,
+   "description": "GPT Telegram Bot",
+   "kind": "assistant",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": null
+  },
+  {
    "repo_full_name": "KonstantinVanov/Article-Assistant--RAG-Telegram-Bot",
    "path": null,
    "stars": 53,
@@ -549,16 +559,6 @@
    "security_grade": "safe",
    "language": "JavaScript",
    "license": "MIT"
-  },
-  {
-   "repo_full_name": "AlexTs10/ai-girlfriend-with-voice-telegram-bot",
-   "path": null,
-   "stars": 52,
-   "description": "GPT Telegram Bot",
-   "kind": "assistant",
-   "security_grade": "safe",
-   "language": "Python",
-   "license": null
   },
   {
    "repo_full_name": "ahkarimi/chapar",
@@ -973,7 +973,7 @@
   {
    "repo_full_name": "grinev/opencode-telegram-bot",
    "path": null,
-   "stars": 1409,
+   "stars": 1410,
    "description": "OpenCode mobile client via Telegram: run and monitor AI coding tasks from your phone while everything runs locally on your machine. OpenCode V2 support.",
    "kind": "remote",
    "security_grade": "safe",
@@ -983,7 +983,7 @@
   {
    "repo_full_name": "banteg/takopi",
    "path": null,
-   "stars": 1072,
+   "stars": 1073,
    "description": "he just wants to help-pi!",
    "kind": "remote",
    "security_grade": "safe",
@@ -1043,7 +1043,7 @@
   {
    "repo_full_name": "alexei-led/ccgram",
    "path": null,
-   "stars": 292,
+   "stars": 293,
    "description": "Telegram ↔ tmux/herdr/agterm bridge for Claude Code, Codex CLI, and Pi Agent. Monitor output, respond to prompts, manage parallel sessions.  Control AI coding agents from your phone.",
    "kind": "remote",
    "security_grade": "safe",
@@ -1119,16 +1119,6 @@
    "security_grade": "safe",
    "language": "TypeScript",
    "license": "MIT"
-  },
-  {
-   "repo_full_name": "Ansh-Vortex/Vortex-Advance-RAT",
-   "path": null,
-   "stars": 100,
-   "description": "Advance Open-Source RAT Builder Access via Telegram Bot with over 60+ commands",
-   "kind": "remote",
-   "security_grade": "safe",
-   "language": null,
-   "license": null
   },
   {
    "repo_full_name": "permgps/herdr-telegram-agents",
@@ -1703,7 +1693,7 @@
   {
    "repo_full_name": "chigwell/telegram-mcp",
    "path": null,
-   "stars": 2295,
+   "stars": 2301,
    "description": "Telegram MCP server powered by Telethon to let MCP clients read chats, manage groups, and send/modify messages, media, contacts, and settings.",
    "kind": "framework",
    "security_grade": "safe",
@@ -1793,7 +1783,7 @@
   {
    "repo_full_name": "serejaris/telegram-skills",
    "path": null,
-   "stars": 63,
+   "stars": 64,
    "description": "Telegram Bot API 10.5 skills for Claude Code & Codex. Скиллы для Telegram-ботов: виджеты, rich-сообщения, кружки, опросы, Mini Apps, Stars",
    "kind": "framework",
    "security_grade": "safe",
@@ -1933,7 +1923,7 @@
   {
    "repo_full_name": "Vicious-Cycle/shirdal",
    "path": null,
-   "stars": 13,
+   "stars": 12,
    "description": "🦅 Fast, async Python framework for Telegram Bot API 10.5 & Native MTProto 2.0 (bots & userbots) — HybridAdapter, Rust crypto (shircrypt), FSM & AI-native llms.txt.",
    "kind": "framework",
    "security_grade": "caution",
@@ -2243,7 +2233,7 @@
   {
    "repo_full_name": "belaytzev/Telebrief",
    "path": null,
-   "stars": 29,
+   "stars": 28,
    "description": "Personal digests from Telegram channels and chats: summarizes threads, extracts key points, and delivers a clean daily/weekly brief with links and context.",
    "kind": "utility",
    "security_grade": "safe",
@@ -2271,6 +2261,16 @@
    "license": "MIT"
   },
   {
+   "repo_full_name": "abirxdhack/Chat-ID-Bot-Aio",
+   "path": null,
+   "stars": 13,
+   "description": "The Chat ID Bot Aiogram is a Telegram bot built with Python and the @aiogram library. It allows users to quickly retrieve the unique IDs of Telegram entities (users, groups, channels, and bots) by sharing them through a user-friendly keyboard interface.",
+   "kind": "utility",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": null
+  },
+  {
    "repo_full_name": "sean-nicholas/parrot",
    "path": null,
    "stars": 13,
@@ -2289,16 +2289,6 @@
    "security_grade": "safe",
    "language": "Go",
    "license": "GPL-3.0"
-  },
-  {
-   "repo_full_name": "abirxdhack/Chat-ID-Bot-Aio",
-   "path": null,
-   "stars": 12,
-   "description": "The Chat ID Bot Aiogram is a Telegram bot built with Python and the @aiogram library. It allows users to quickly retrieve the unique IDs of Telegram entities (users, groups, channels, and bots) by sharing them through a user-friendly keyboard interface.",
-   "kind": "utility",
-   "security_grade": "safe",
-   "language": "Python",
-   "license": null
   },
   {
    "repo_full_name": "1995parham/ELBoT",
@@ -2553,7 +2543,7 @@
   {
    "repo_full_name": "FlipZ3ro/robinhood-lp-bot",
    "path": null,
-   "stars": 70,
+   "stars": 71,
    "description": "🐷 Telegram-controlled LP bot for Robinhood Chain — auto liquidity on Uniswap v2/v3/v4 (incl. USDG pairs) via KyberSwap best-route, with real-time Nitro sequencer feed, self-run honeypot tests, GMGN/LLM screening, and shareable profit cards.",
    "kind": "business",
    "security_grade": "safe",
