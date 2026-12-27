@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26",
+ "generated": "2026-12-27",
  "source": "https://agentskillshub.top/best/telegram-bot/",
  "kinds": [
   {
@@ -93,7 +93,7 @@
   {
    "repo_full_name": "smixs/agent-second-brain",
    "path": null,
-   "stars": 545,
+   "stars": 546,
    "description": "An always-on second brain you talk to. Voice notes in Telegram → typed, linked knowledge in your Obsidian vault. Runs 24/7 on the Claude subscription you already have.",
    "kind": "assistant",
    "security_grade": "safe",
@@ -533,7 +533,7 @@
   {
    "repo_full_name": "AlexTs10/ai-girlfriend-with-voice-telegram-bot",
    "path": null,
-   "stars": 53,
+   "stars": 54,
    "description": "GPT Telegram Bot",
    "kind": "assistant",
    "security_grade": "safe",
@@ -1023,7 +1023,7 @@
   {
    "repo_full_name": "SouravBeraAkaSpeed/xiryn",
    "path": null,
-   "stars": 452,
+   "stars": 451,
    "description": "Xiryn — the open-source personal agent. Does everything Muse, Grok Bot and Dots do, on your own computer: each agent gets its own Linux desktop in Docker, any model with your keys, an encrypted vault, and control from Telegram.",
    "kind": "remote",
    "security_grade": "safe",
@@ -1411,6 +1411,16 @@
    "license": "MIT"
   },
   {
+   "repo_full_name": "guzus/tg-claude",
+   "path": null,
+   "stars": 14,
+   "description": "Telegram/Discord client for Claude Code",
+   "kind": "remote",
+   "security_grade": "safe",
+   "language": "TypeScript",
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "hada0127/cc-telegram",
    "path": null,
    "stars": 14,
@@ -1419,16 +1429,6 @@
    "security_grade": "safe",
    "language": "JavaScript",
    "license": null
-  },
-  {
-   "repo_full_name": "guzus/tg-claude",
-   "path": null,
-   "stars": 13,
-   "description": "Telegram/Discord client for Claude Code",
-   "kind": "remote",
-   "security_grade": "safe",
-   "language": "TypeScript",
-   "license": "MIT"
   },
   {
    "repo_full_name": "dewil/claude-control",
@@ -1683,7 +1683,7 @@
   {
    "repo_full_name": "aiogram/aiogram",
    "path": null,
-   "stars": 5981,
+   "stars": 5983,
    "description": "aiogram is a modern and fully asynchronous framework for Telegram Bot API written in Python using asyncio",
    "kind": "framework",
    "security_grade": "safe",
@@ -1693,7 +1693,7 @@
   {
    "repo_full_name": "chigwell/telegram-mcp",
    "path": null,
-   "stars": 2301,
+   "stars": 2310,
    "description": "Telegram MCP server powered by Telethon to let MCP clients read chats, manage groups, and send/modify messages, media, contacts, and settings.",
    "kind": "framework",
    "security_grade": "safe",
@@ -1783,7 +1783,7 @@
   {
    "repo_full_name": "serejaris/telegram-skills",
    "path": null,
-   "stars": 64,
+   "stars": 65,
    "description": "Telegram Bot API 10.5 skills for Claude Code & Codex. Скиллы для Telegram-ботов: виджеты, rich-сообщения, кружки, опросы, Mini Apps, Stars",
    "kind": "framework",
    "security_grade": "safe",
@@ -2043,7 +2043,7 @@
   {
    "repo_full_name": "groupultra/telegram-search",
    "path": null,
-   "stars": 4165,
+   "stars": 4167,
    "description": "🔍 导出并模糊搜索 Telegram 聊天记录 | Export and fuzzy search your Telegram chat history",
    "kind": "utility",
    "security_grade": "safe",
@@ -2111,6 +2111,16 @@
    "license": null
   },
   {
+   "repo_full_name": "Derrors/reelay",
+   "path": null,
+   "stars": 122,
+   "description": "自托管的 Telegram → 115 网盘自动转存：AI 识别分享链接，审批后转存并按 Jellyfin/Emby 规范整理入库",
+   "kind": "utility",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "callsmusic/vcpb",
    "path": null,
    "stars": 121,
@@ -2119,16 +2129,6 @@
    "security_grade": "safe",
    "language": "Python",
    "license": "AGPL-3.0"
-  },
-  {
-   "repo_full_name": "Derrors/reelay",
-   "path": null,
-   "stars": 120,
-   "description": "自托管的 Telegram → 115 网盘自动转存：AI 识别分享链接，审批后转存并按 Jellyfin/Emby 规范整理入库",
-   "kind": "utility",
-   "security_grade": "safe",
-   "language": "Python",
-   "license": "MIT"
   },
   {
    "repo_full_name": "noob-mukesh/MukeshRobot",
@@ -2563,7 +2563,7 @@
   {
    "repo_full_name": "Kingler16/Velora",
    "path": null,
-   "stars": 52,
+   "stars": 53,
    "description": "Your AI-powered personal wealth advisor. Automated portfolio monitoring, market analysis, and investment briefings delivered via Telegram. Runs on Claude Code with your existing Max/Pro subscription — no API costs.",
    "kind": "business",
    "security_grade": "caution",
