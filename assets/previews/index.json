@@ -1,14 +1,4 @@
 {
- "EvilFreelancer/tgfake": {
-  "repo": "EvilFreelancer/tgfake",
-  "url": "https://raw.githubusercontent.com/EvilFreelancer/tgfake/HEAD/docs/assets/chat-page.png",
-  "alt": "The chat page: the person's side of the conversation on the left, the bot's keyb",
-  "score": -2.5,
-  "type": "image/png",
-  "bytes": 85710,
-  "file": "EvilFreelancer__tgfake.jpg",
-  "still": "EvilFreelancer__tgfake.jpg"
- },
  "Fractera/web4-node-starter-kit": {
   "repo": "Fractera/web4-node-starter-kit",
   "url": "https://raw.githubusercontent.com/Fractera/web4-node-starter-kit/main/public/video/git-fork.gif",
@@ -98,16 +88,6 @@
   "bytes": 35088,
   "file": "ortegarod__openclaw-vps-deploy.jpg",
   "still": "ortegarod__openclaw-vps-deploy.jpg"
- },
- "qwwiwi/codex-cli-telegram-plugin": {
-  "repo": "qwwiwi/codex-cli-telegram-plugin",
-  "url": "https://raw.githubusercontent.com/qwwiwi/codex-cli-telegram-plugin/HEAD/docs/images/banner-dark.png",
-  "alt": "Codex CLI Telegram Plugin",
-  "score": -2.5,
-  "type": "image/png",
-  "bytes": 1239043,
-  "file": "qwwiwi__codex-cli-telegram-plugin.jpg",
-  "still": "qwwiwi__codex-cli-telegram-plugin.jpg"
  },
  "shakhruz/mila-agent": {
   "repo": "shakhruz/mila-agent",

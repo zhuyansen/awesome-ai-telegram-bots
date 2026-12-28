@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27",
+ "generated": "2026-12-28",
  "source": "https://agentskillshub.top/best/telegram-bot/",
  "kinds": [
   {
@@ -43,7 +43,7 @@
   {
    "repo_full_name": "father-bot/chatgpt_telegram_bot",
    "path": null,
-   "stars": 5560,
+   "stars": 5561,
    "description": "💬 Telegram bot with ChatGPT & Claude Python-based, using OpenAI's API.",
    "kind": "assistant",
    "security_grade": "safe",
@@ -73,7 +73,7 @@
   {
    "repo_full_name": "yym68686/ChatGPT-Telegram-Bot",
    "path": null,
-   "stars": 1293,
+   "stars": 1294,
    "description": "TeleChat: 🤖️ an AI chat Telegram bot can Web Search Powered by GPT-5, DALL·E , Groq, Gemini 2.5 Pro/Flash and the official Claude4.1 API using Python on Zeabur, fly.io and Replit.",
    "kind": "assistant",
    "security_grade": "safe",
@@ -93,7 +93,7 @@
   {
    "repo_full_name": "smixs/agent-second-brain",
    "path": null,
-   "stars": 546,
+   "stars": 548,
    "description": "An always-on second brain you talk to. Voice notes in Telegram → typed, linked knowledge in your Obsidian vault. Runs 24/7 on the Claude subscription you already have.",
    "kind": "assistant",
    "security_grade": "safe",
@@ -153,7 +153,7 @@
   {
    "repo_full_name": "smixs/iva-agent",
    "path": null,
-   "stars": 329,
+   "stars": 330,
    "description": "AI assistant in Telegram that remembers everything and helps you run your life. Self-hosted in one command.",
    "kind": "assistant",
    "security_grade": "safe",
@@ -623,7 +623,7 @@
   {
    "repo_full_name": "shanzi/Telegram-ChatGPT",
    "path": null,
-   "stars": 28,
+   "stars": 27,
    "description": "A customizable Telegram bot with a ChatGPT (or GPT4, bring your own API key) backend. You can configure the bot’s context and prompt in template settings.",
    "kind": "assistant",
    "security_grade": "safe",
@@ -661,16 +661,6 @@
    "license": "MIT"
   },
   {
-   "repo_full_name": "JackBekket/Hellper",
-   "path": null,
-   "stars": 21,
-   "description": "Telegram bot which can work with both openAI and LocalAI modes, it also uses UncensoredGPT models like Wizard-Uncensored. It can be launch at ordinary gamer PC without specific ai-gpu hardware",
-   "kind": "assistant",
-   "security_grade": "safe",
-   "language": "Go",
-   "license": null
-  },
-  {
    "repo_full_name": "muthupriyan-dev/telegram-ai-bot",
    "path": null,
    "stars": 21,
@@ -678,6 +668,16 @@
    "kind": "assistant",
    "security_grade": "safe",
    "language": "JavaScript",
+   "license": null
+  },
+  {
+   "repo_full_name": "JackBekket/Hellper",
+   "path": null,
+   "stars": 20,
+   "description": "Telegram bot which can work with both openAI and LocalAI modes, it also uses UncensoredGPT models like Wizard-Uncensored. It can be launch at ordinary gamer PC without specific ai-gpu hardware",
+   "kind": "assistant",
+   "security_grade": "safe",
+   "language": "Go",
    "license": null
   },
   {
@@ -973,7 +973,7 @@
   {
    "repo_full_name": "grinev/opencode-telegram-bot",
    "path": null,
-   "stars": 1410,
+   "stars": 1411,
    "description": "OpenCode mobile client via Telegram: run and monitor AI coding tasks from your phone while everything runs locally on your machine. OpenCode V2 support.",
    "kind": "remote",
    "security_grade": "safe",
@@ -1023,7 +1023,7 @@
   {
    "repo_full_name": "SouravBeraAkaSpeed/xiryn",
    "path": null,
-   "stars": 451,
+   "stars": 450,
    "description": "Xiryn — the open-source personal agent. Does everything Muse, Grok Bot and Dots do, on your own computer: each agent gets its own Linux desktop in Docker, any model with your keys, an encrypted vault, and control from Telegram.",
    "kind": "remote",
    "security_grade": "safe",
@@ -1053,7 +1053,7 @@
   {
    "repo_full_name": "six-ddc/ccbot",
    "path": null,
-   "stars": 278,
+   "stars": 279,
    "description": "Telegram ↔ tmux bridge for Claude Code: 1 topic = 1 window = 1 session",
    "kind": "remote",
    "security_grade": "safe",
@@ -1183,7 +1183,7 @@
   {
    "repo_full_name": "littlebearapps/untether",
    "path": null,
-   "stars": 83,
+   "stars": 84,
    "description": "Run your coding agents from Telegram. A bridge for Claude Code, Codex, OpenCode, Pi and Antigravity CLI: send tasks by text or voice, watch them work and approve changes from your phone.",
    "kind": "remote",
    "security_grade": "safe",
@@ -1203,7 +1203,7 @@
   {
    "repo_full_name": "smixs/pi-durable-telegram",
    "path": null,
-   "stars": 69,
+   "stars": 70,
    "description": "Always-on durable pi agent on your server that you talk to in Telegram. Survives crashes and restarts, keeps history in SQLite. pi-durable Telegram gateway.",
    "kind": "remote",
    "security_grade": "safe",
@@ -1393,7 +1393,7 @@
   {
    "repo_full_name": "mgaitan/telegram-acp-bot",
    "path": null,
-   "stars": 17,
+   "stars": 18,
    "description": "A Telegram bot that implements Agent Client Protocol to interact with AI agents",
    "kind": "remote",
    "security_grade": "safe",
@@ -1683,7 +1683,7 @@
   {
    "repo_full_name": "aiogram/aiogram",
    "path": null,
-   "stars": 5983,
+   "stars": 5985,
    "description": "aiogram is a modern and fully asynchronous framework for Telegram Bot API written in Python using asyncio",
    "kind": "framework",
    "security_grade": "safe",
@@ -1693,7 +1693,7 @@
   {
    "repo_full_name": "chigwell/telegram-mcp",
    "path": null,
-   "stars": 2310,
+   "stars": 2315,
    "description": "Telegram MCP server powered by Telethon to let MCP clients read chats, manage groups, and send/modify messages, media, contacts, and settings.",
    "kind": "framework",
    "security_grade": "safe",
@@ -1783,7 +1783,7 @@
   {
    "repo_full_name": "serejaris/telegram-skills",
    "path": null,
-   "stars": 65,
+   "stars": 66,
    "description": "Telegram Bot API 10.5 skills for Claude Code & Codex. Скиллы для Telegram-ботов: виджеты, rich-сообщения, кружки, опросы, Mini Apps, Stars",
    "kind": "framework",
    "security_grade": "safe",
@@ -2043,7 +2043,7 @@
   {
    "repo_full_name": "groupultra/telegram-search",
    "path": null,
-   "stars": 4167,
+   "stars": 4168,
    "description": "🔍 导出并模糊搜索 Telegram 聊天记录 | Export and fuzzy search your Telegram chat history",
    "kind": "utility",
    "security_grade": "safe",
@@ -2463,7 +2463,7 @@
   {
    "repo_full_name": "MiHaKun/Telegram-interactive-bot",
    "path": null,
-   "stars": 368,
+   "stars": 367,
    "description": "Telegram(电报/纸飞机)的开源双向机器人（客服机器人？）。避免垃圾信息；让被限制的客户可以顺利联系到你；支持后台分组，算是一个简易的CRM系统。Open-source interactive bot on Telegram. Avoid spam messages; allow restricted customers to contact you smoothly.Simple CRM system.",
    "kind": "business",
    "security_grade": "safe",
@@ -2493,7 +2493,7 @@
   {
    "repo_full_name": "trizin/Telegram-Airdrop-Bot",
    "path": null,
-   "stars": 133,
+   "stars": 132,
    "description": "Very simple telegram airdrop bot",
    "kind": "business",
    "security_grade": "safe",
@@ -2543,7 +2543,7 @@
   {
    "repo_full_name": "FlipZ3ro/robinhood-lp-bot",
    "path": null,
-   "stars": 71,
+   "stars": 70,
    "description": "🐷 Telegram-controlled LP bot for Robinhood Chain — auto liquidity on Uniswap v2/v3/v4 (incl. USDG pairs) via KyberSwap best-route, with real-time Nitro sequencer feed, self-run honeypot tests, GMGN/LLM screening, and shareable profit cards.",
    "kind": "business",
    "security_grade": "safe",
