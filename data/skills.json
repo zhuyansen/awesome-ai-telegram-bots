@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30",
+ "generated": "2026-12-31",
  "source": "https://agentskillshub.top/best/telegram-bot/",
  "kinds": [
   {
@@ -153,7 +153,7 @@
   {
    "repo_full_name": "smixs/iva-agent",
    "path": null,
-   "stars": 331,
+   "stars": 333,
    "description": "AI assistant in Telegram that remembers everything and helps you run your life. Self-hosted in one command.",
    "kind": "assistant",
    "security_grade": "safe",
@@ -281,6 +281,16 @@
    "license": "MIT"
   },
   {
+   "repo_full_name": "Kourva/AwesomeChatGPTBot",
+   "path": null,
+   "stars": 165,
+   "description": "Async pyTelegramBotAPI bot with a modular multi-provider layer, streaming, Cloudflare worker proxy, sessions, inline mode. Free, no API key.",
+   "kind": "assistant",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "Timmy-web/Poe-Telegram-Chatbot",
    "path": null,
    "stars": 165,
@@ -289,16 +299,6 @@
    "security_grade": "safe",
    "language": "Python",
    "license": null
-  },
-  {
-   "repo_full_name": "Kourva/AwesomeChatGPTBot",
-   "path": null,
-   "stars": 164,
-   "description": "Async pyTelegramBotAPI bot with a modular multi-provider layer, streaming, Cloudflare worker proxy, sessions, inline mode. Free, no API key.",
-   "kind": "assistant",
-   "security_grade": "safe",
-   "language": "Python",
-   "license": "MIT"
   },
   {
    "repo_full_name": "kargarisaac/telegram_link_summarizer_agent",
@@ -323,7 +323,7 @@
   {
    "repo_full_name": "Hamster-Prime/Smart_Group_Bot",
    "path": null,
-   "stars": 130,
+   "stars": 129,
    "description": "基于 LLM 的 Telegram 群聊智能管理机器人 — 智能决策、知识库 RAG、内容审查、贴纸学习、联网搜索、多层记忆架构",
    "kind": "assistant",
    "security_grade": "safe",
@@ -401,6 +401,16 @@
    "license": "MIT"
   },
   {
+   "repo_full_name": "Magerko/TelegramHelper",
+   "path": null,
+   "stars": 79,
+   "description": "Персональный AI-ассистент для Telegram: userbot + control bot с агентом, понимающим голос и свободный текст. SQLite FTS5, Qdrant, Whisper, OpenAI/Gemini.",
+   "kind": "assistant",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "MIT"
+  },
+  {
    "repo_full_name": "noes14155/Telegrambot-with-GPT",
    "path": null,
    "stars": 79,
@@ -409,16 +419,6 @@
    "security_grade": "safe",
    "language": "Python",
    "license": "GPL-2.0"
-  },
-  {
-   "repo_full_name": "Magerko/TelegramHelper",
-   "path": null,
-   "stars": 78,
-   "description": "Персональный AI-ассистент для Telegram: userbot + control bot с агентом, понимающим голос и свободный текст. SQLite FTS5, Qdrant, Whisper, OpenAI/Gemini.",
-   "kind": "assistant",
-   "security_grade": "safe",
-   "language": "Python",
-   "license": "MIT"
   },
   {
    "repo_full_name": "tusharhero/aitelegrambot",
@@ -473,7 +473,7 @@
   {
    "repo_full_name": "thaolst/tara-bot",
    "path": null,
-   "stars": 63,
+   "stars": 64,
    "description": "Tara Bot — AI Telegram agent: search flights, compare prices, inject affiliate links",
    "kind": "assistant",
    "security_grade": "safe",
@@ -491,6 +491,16 @@
    "license": "Apache-2.0"
   },
   {
+   "repo_full_name": "tuuject/surowan",
+   "path": null,
+   "stars": 58,
+   "description": "基于 Agent 的 AI 驱动 Telegram Bot「塑料碗」",
+   "kind": "assistant",
+   "security_grade": "safe",
+   "language": "TypeScript",
+   "license": "Apache-2.0"
+  },
+  {
    "repo_full_name": "s-nagaev/chibi",
    "path": null,
    "stars": 56,
@@ -499,16 +509,6 @@
    "security_grade": "safe",
    "language": "Python",
    "license": "MIT"
-  },
-  {
-   "repo_full_name": "tuuject/surowan",
-   "path": null,
-   "stars": 56,
-   "description": "基于 Agent 的 AI 驱动 Telegram Bot「塑料碗」",
-   "kind": "assistant",
-   "security_grade": "safe",
-   "language": "TypeScript",
-   "license": "Apache-2.0"
   },
   {
    "repo_full_name": "vladislav-bordiug/ChatGPT_DALL_E_StableDiffusion_Telegram_Bot",
@@ -663,7 +663,7 @@
   {
    "repo_full_name": "muthupriyan-dev/telegram-ai-bot",
    "path": null,
-   "stars": 21,
+   "stars": 22,
    "description": null,
    "kind": "assistant",
    "security_grade": "safe",
@@ -963,7 +963,7 @@
   {
    "repo_full_name": "overwirehq/claude-code-telegram",
    "path": null,
-   "stars": 2848,
+   "stars": 2849,
    "description": "A powerful Telegram bot that provides remote access to Claude Code, enabling developers to interact with their projects from anywhere with full AI assistance and session persistence.",
    "kind": "remote",
    "security_grade": "safe",
@@ -973,7 +973,7 @@
   {
    "repo_full_name": "grinev/opencode-telegram-bot",
    "path": null,
-   "stars": 1414,
+   "stars": 1416,
    "description": "OpenCode mobile client via Telegram: run and monitor AI coding tasks from your phone while everything runs locally on your machine. OpenCode V2 support.",
    "kind": "remote",
    "security_grade": "safe",
@@ -993,7 +993,7 @@
   {
    "repo_full_name": "hanxiao/claudecode-telegram",
    "path": null,
-   "stars": 614,
+   "stars": 613,
    "description": "Telegram bridge for Claude Code",
    "kind": "remote",
    "security_grade": "safe",
@@ -1133,7 +1133,7 @@
   {
    "repo_full_name": "pavel-molyanov/telegram-ai-agent",
    "path": null,
-   "stars": 95,
+   "stars": 96,
    "description": "Generic Claude/Codex Telegram bot runtime",
    "kind": "remote",
    "security_grade": "safe",
@@ -1193,7 +1193,7 @@
   {
    "repo_full_name": "smixs/pi-durable-telegram",
    "path": null,
-   "stars": 74,
+   "stars": 75,
    "description": "Always-on durable pi agent on your server that you talk to in Telegram. Survives crashes and restarts, keeps history in SQLite. pi-durable Telegram gateway.",
    "kind": "remote",
    "security_grade": "safe",
@@ -1471,6 +1471,16 @@
    "license": null
   },
   {
+   "repo_full_name": "NotMmd/tgharness",
+   "path": null,
+   "stars": 8,
+   "description": "Telegram CLI and local MCP server for AI agents. Manage user accounts and bots via MTProto or the HTTP Bot API. Search chats and review messages before sending.",
+   "kind": "remote",
+   "security_grade": "safe",
+   "language": "Python",
+   "license": "NOASSERTION"
+  },
+  {
    "repo_full_name": "moeacgx/cc-switch-bot",
    "path": null,
    "stars": 8,
@@ -1683,7 +1693,7 @@
   {
    "repo_full_name": "aiogram/aiogram",
    "path": null,
-   "stars": 5990,
+   "stars": 5991,
    "description": "aiogram is a modern and fully asynchronous framework for Telegram Bot API written in Python using asyncio",
    "kind": "framework",
    "security_grade": "safe",
@@ -1693,7 +1703,7 @@
   {
    "repo_full_name": "chigwell/telegram-mcp",
    "path": null,
-   "stars": 2325,
+   "stars": 2330,
    "description": "Telegram MCP server powered by Telethon to let MCP clients read chats, manage groups, and send/modify messages, media, contacts, and settings.",
    "kind": "framework",
    "security_grade": "safe",
@@ -2073,7 +2083,7 @@
   {
    "repo_full_name": "Priler/samurai",
    "path": null,
-   "stars": 310,
+   "stars": 312,
    "description": "Simple, yet effective auto-moderator bot for Telegram. With reports, logs, profanity filter, anti-spam AI, NSFW detection AI and more :3",
    "kind": "utility",
    "security_grade": "safe",
@@ -2113,7 +2123,7 @@
   {
    "repo_full_name": "Derrors/reelay",
    "path": null,
-   "stars": 125,
+   "stars": 128,
    "description": "自托管的 Telegram → 115 网盘自动转存：AI 识别分享链接，审批后转存并按 Jellyfin/Emby 规范整理入库",
    "kind": "utility",
    "security_grade": "safe",
@@ -2233,7 +2243,7 @@
   {
    "repo_full_name": "belaytzev/Telebrief",
    "path": null,
-   "stars": 28,
+   "stars": 29,
    "description": "Personal digests from Telegram channels and chats: summarizes threads, extracts key points, and delivers a clean daily/weekly brief with links and context.",
    "kind": "utility",
    "security_grade": "safe",
@@ -2373,7 +2383,7 @@
   {
    "repo_full_name": "PythonHubStudio/aiogram-3-course-telegram-bot",
    "path": null,
-   "stars": 127,
+   "stars": 126,
    "description": null,
    "kind": "fun",
    "security_grade": "safe",
@@ -2453,7 +2463,7 @@
   {
    "repo_full_name": "KEV0143/Telegram-MedicalBot",
    "path": null,
-   "stars": 2109,
+   "stars": 2110,
    "description": "Система поддержки пользователей в Telegram: обработка пользовательских вопросов через тикет-систему и генерация ответов оператору как на основе базы знаний, так и с помощью AI.",
    "kind": "business",
    "security_grade": "safe",
@@ -2553,7 +2563,7 @@
   {
    "repo_full_name": "Opselon/ForexTradingBot",
    "path": null,
-   "stars": 68,
+   "stars": 69,
    "description": "ForexSignalBot is an advanced, AI-driven Telegram bot meticulously engineered for the Forex market. It delivers real-time, high-precision trading signals, aggregates intelligent market news, and features an integrated auto-forwarder for seamless execution with trading clients. Built on .NET 9 with Clean Architecture and Domain-Driven Design",
    "kind": "business",
    "security_grade": "caution",
@@ -2593,7 +2603,7 @@
   {
    "repo_full_name": "Awaisali36/stock-analysis-telegram-bot",
    "path": null,
-   "stars": 14,
+   "stars": 15,
    "description": "📈 Telegram bot that delivers comprehensive US stock analysis combining real-time technical data, AI-powered news sentiment, and fundamental metrics. Get dual-timeframe recommendations for day trading and long-term investing.",
    "kind": "business",
    "security_grade": "safe",
