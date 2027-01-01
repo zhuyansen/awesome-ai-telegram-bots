@@ -28,9 +28,9 @@ Whichever you pick: 9 of the 14 agent bots run with permission prompts off, so t
 
 <table>
 <tr>
-<td align="center" valign="top" width="33%"><b>💬 AI assistants</b><br><sub>92 repos</sub><br><br><a href="https://github.com/shakhruz/mila-agent"><img src="assets/previews/shakhruz__mila-agent.jpg" width="260" alt="shakhruz/mila-agent"></a><br><sub>AI chat assistants in Telegram: GPT, Claude, Gemini, local models.</sub><br><a href="#type-assistant"><b>View the list →</b></a></td>
+<td align="center" valign="top" width="33%"><b>💬 AI assistants</b><br><sub>91 repos</sub><br><br><a href="https://github.com/shakhruz/mila-agent"><img src="assets/previews/shakhruz__mila-agent.jpg" width="260" alt="shakhruz/mila-agent"></a><br><sub>AI chat assistants in Telegram: GPT, Claude, Gemini, local models.</sub><br><a href="#type-assistant"><b>View the list →</b></a></td>
 <td align="center" valign="top" width="33%"><b>🛰 Agent remote control</b><br><sub>73 repos</sub><br><br><a href="https://github.com/hlibsuslov/telegram-bot-ui"><img src="assets/previews/hlibsuslov__telegram-bot-ui.gif" width="260" alt="hlibsuslov/telegram-bot-ui"></a><br><sub>Control Claude Code, Codex or a computer from your phone.</sub><br><a href="#type-remote"><b>View the list →</b></a></td>
-<td align="center" valign="top" width="33%"><b>🧱 Frameworks & MCP</b><br><sub>36 repos</sub><br><br><a href="https://github.com/metawka/tg-bot-ultra-skill"><img src="assets/previews/metawka__tg-bot-ultra-skill.jpg" width="260" alt="metawka/tg-bot-ultra-skill"></a><br><sub>Libraries, templates and MCP servers for building bots.</sub><br><a href="#type-framework"><b>View the list →</b></a></td>
+<td align="center" valign="top" width="33%"><b>🧱 Frameworks & MCP</b><br><sub>37 repos</sub><br><br><a href="https://github.com/LNX-USER/telegram-mini-app-template"><img src="assets/previews/LNX-USER__telegram-mini-app-template.gif" width="260" alt="LNX-USER/telegram-mini-app-template"></a><br><sub>Libraries, templates and MCP servers for building bots.</sub><br><a href="#type-framework"><b>View the list →</b></a></td>
 </tr>
 <tr>
 <td align="center" valign="top" width="33%"><b>🧰 Utility bots</b><br><sub>32 repos</sub><br><br><sub>Downloads, files, translation, group management.</sub><br><a href="#type-utility"><b>View the list →</b></a></td>
@@ -42,9 +42,9 @@ Whichever you pick: 9 of the 14 agent bots run with permission prompts off, so t
 ## Contents
 
 - [🧪 Tested end to end](#tested)
-- [💬 AI assistants](#type-assistant) (92)
+- [💬 AI assistants](#type-assistant) (91)
 - [🛰 Agent remote control](#type-remote) (73)
-- [🧱 Frameworks & MCP](#type-framework) (36)
+- [🧱 Frameworks & MCP](#type-framework) (37)
 - [🧰 Utility bots](#type-utility) (32)
 - [🎲 Fun & learning](#type-fun) (9)
 - [💼 Business](#type-business) (26)
@@ -116,7 +116,6 @@ On 2026-10-10 we read the source of 20 of these bots. A bot needs a BotFather to
 | [smixs/agent-second-brain](https://github.com/smixs/agent-second-brain) | 548 | An always-on second brain you talk to. Voice notes in Telegram → typed, linked knowledge in your Obsidian vault. Runs 24/7 on the Claude subscription… | [SAFE](https://agentskillshub.top/skill/smixs/agent-second-brain/) |
 | [linuz90/claude-telegram-bot](https://github.com/linuz90/claude-telegram-bot) | 452 |  | [SAFE](https://agentskillshub.top/skill/linuz90/claude-telegram-bot/) |
 | [polakowo/gpt2bot](https://github.com/polakowo/gpt2bot) | 443 | Your new Telegram buddy powered by transformers | [SAFE](https://agentskillshub.top/skill/polakowo/gpt2bot/) |
-| [Johnsheng1/cf-ai-TGbot](https://github.com/Johnsheng1/cf-ai-TGbot) | 380 | CF-ai-TGbot is a customizable Telegram bot powered by Node.js, integrating Cloudflare AI Gateway for smart, context-aware conversations. 🌐🤖 | [SAFE](https://agentskillshub.top/skill/Johnsheng1/cf-ai-TGbot/) |
 | [F33RNI/GPT-Telegramus](https://github.com/F33RNI/GPT-Telegramus) | 350 | 💜 The best free Telegram bot for ChatGPT, Microsoft Copilot (aka Bing AI / Sidney / EdgeGPT), Microsoft Copilot Designer (aka BingImageCreator), Gemi… | [CAUTION](https://agentskillshub.top/skill/F33RNI/GPT-Telegramus/) |
 | [nalgeon/pokitoki](https://github.com/nalgeon/pokitoki) | 342 | Humble AI Telegram Bot | [SAFE](https://agentskillshub.top/skill/nalgeon/pokitoki/) |
 | [smixs/iva-agent](https://github.com/smixs/iva-agent) | 333 | AI assistant in Telegram that remembers everything and helps you run your life. Self-hosted in one command. | [SAFE](https://agentskillshub.top/skill/smixs/iva-agent/) |
@@ -129,7 +128,7 @@ On 2026-10-10 we read the source of 20 of these bots. A bot needs a BotFather to
 | [ciuzaak/Claude-Telegram-Bot](https://github.com/ciuzaak/Claude-Telegram-Bot) | 202 | Anthropic Claude & Google Bard Bot for Telegram. | [SAFE](https://agentskillshub.top/skill/ciuzaak/Claude-Telegram-Bot/) |
 | [missingus3r/friday-showcase](https://github.com/missingus3r/friday-showcase) | 196 | Friday — A 24/7 AI Assistant Built Entirely on Claude Code. A Tiny Moon Labs product (tinymoonlabs.com). | [SAFE](https://agentskillshub.top/skill/missingus3r/friday-showcase/) |
 | [sudo-eugene/Connect-Telegram-Bot-to-Google-Sheets-ChatGPT-OpenAI](https://github.com/sudo-eugene/Connect-Telegram-Bot-to-Google-Sheets-ChatGPT-OpenAI) | 191 | Connect Telegram Bot to Google Sheets via Google Apps Scripts | [SAFE](https://agentskillshub.top/skill/sudo-eugene/Connect-Telegram-Bot-to-Google-Sheets-ChatGPT-OpenAI/) |
-| [imkofty/Hermuse](https://github.com/imkofty/Hermuse) | 189 | Hermuse (Hermes + Muse) — personal AI agent stack built for Muse: Hermes + 9Router + Telegram gateway, automated install, Cloudflare tunnel, watchdog… | [CAUTION](https://agentskillshub.top/skill/imkofty/Hermuse/) |
+| [imkofty/Hermuse](https://github.com/imkofty/Hermuse) | 190 | Hermuse (Hermes + Muse) — personal AI agent stack built for Muse: Hermes + 9Router + Telegram gateway, automated install, Cloudflare tunnel, watchdog… | [CAUTION](https://agentskillshub.top/skill/imkofty/Hermuse/) |
 | [HexyeDEV/Telegram-Chatbot-Gpt4Free](https://github.com/HexyeDEV/Telegram-Chatbot-Gpt4Free) | 169 | This is a Python-based Telegram bot using the telethon library. The bot responds to messages using the evagpt4 reverse engeneered api from GPT4FREE r… | [SAFE](https://agentskillshub.top/skill/HexyeDEV/Telegram-Chatbot-Gpt4Free/) |
 | [flynnoct/chatgpt-telegram-bot](https://github.com/flynnoct/chatgpt-telegram-bot) | 169 | Telegram bot implemented by OFFICIAL OpenAI ChatGPT API (gpt-3.5-turbo, released on 2023-03-01) | [SAFE](https://agentskillshub.top/skill/flynnoct/chatgpt-telegram-bot/) |
 | [Kourva/AwesomeChatGPTBot](https://github.com/Kourva/AwesomeChatGPTBot) | 165 | Async pyTelegramBotAPI bot with a modular multi-provider layer, streaming, Cloudflare worker proxy, sessions, inline mode. Free, no API key. | [SAFE](https://agentskillshub.top/skill/Kourva/AwesomeChatGPTBot/) |
@@ -152,11 +151,11 @@ On 2026-10-10 we read the source of 20 of these bots. A bot needs a BotFather to
 | [harshitethic/ChatGPT-Telegram-Bot](https://github.com/harshitethic/ChatGPT-Telegram-Bot) | 72 | Legacy Python Telegram AI bot example, with safer key handling, configuration tests, and documented compatibility limits | [SAFE](https://agentskillshub.top/skill/harshitethic/ChatGPT-Telegram-Bot/) |
 | [flows-network/telegram-llm](https://github.com/flows-network/telegram-llm) | 71 | A Telegram LLM bot written in Rust | [SAFE](https://agentskillshub.top/skill/flows-network/telegram-llm/) |
 | [thaolst/tara-bot](https://github.com/thaolst/tara-bot) | 64 | Tara Bot — AI Telegram agent: search flights, compare prices, inject affiliate links | [SAFE](https://agentskillshub.top/skill/thaolst/tara-bot/) |
+| [tuuject/surowan](https://github.com/tuuject/surowan) | 62 | 基于 Agent 的 AI 驱动 Telegram Bot「塑料碗」 | [SAFE](https://agentskillshub.top/skill/tuuject/surowan/) |
 | [jf3tt/chatgpt-telegram-bot](https://github.com/jf3tt/chatgpt-telegram-bot) | 61 | Python telegram bot, which utilizes the OpenAI API for implementing GPT-4 and speech-to-text functionality. The bot handles text and voice input from… | [SAFE](https://agentskillshub.top/skill/jf3tt/chatgpt-telegram-bot/) |
-| [tuuject/surowan](https://github.com/tuuject/surowan) | 58 | 基于 Agent 的 AI 驱动 Telegram Bot「塑料碗」 | [SAFE](https://agentskillshub.top/skill/tuuject/surowan/) |
-| [s-nagaev/chibi](https://github.com/s-nagaev/chibi) | 56 | Your Digital Companion. Self-hosted Telegram bot orchestrating multiple AI providers (OpenAI, Anthropic, Google, xAI, DeepSeek, Mistral, Alibaba, Min… | [SAFE](https://agentskillshub.top/skill/s-nagaev/chibi/) |
 | [vladislav-bordiug/ChatGPT_DALL_E_StableDiffusion_Telegram_Bot](https://github.com/vladislav-bordiug/ChatGPT_DALL_E_StableDiffusion_Telegram_Bot) | 56 | This is ChatGPT, DALL·E, Stable Diffusion python-telegram-bot with cryptocurrency payments. It allows you to generate images and chat with ChatGPT. | [CAUTION](https://agentskillshub.top/skill/vladislav-bordiug/ChatGPT_DALL_E_StableDiffusion_Telegram_Bot/) |
 | [emingenc/telegramGPT](https://github.com/emingenc/telegramGPT) | 55 | step-by-step guide on creating your very own AI bot using Python, Telegram, and OpenAI GPT models. | [SAFE](https://agentskillshub.top/skill/emingenc/telegramGPT/) |
+| [s-nagaev/chibi](https://github.com/s-nagaev/chibi) | 55 | Your Digital Companion. Self-hosted Telegram bot orchestrating multiple AI providers (OpenAI, Anthropic, Google, xAI, DeepSeek, Mistral, Alibaba, Min… | [SAFE](https://agentskillshub.top/skill/s-nagaev/chibi/) |
 | [AlexTs10/ai-girlfriend-with-voice-telegram-bot](https://github.com/AlexTs10/ai-girlfriend-with-voice-telegram-bot) | 54 | GPT Telegram Bot | [SAFE](https://agentskillshub.top/skill/AlexTs10/ai-girlfriend-with-voice-telegram-bot/) |
 | [KonstantinVanov/Article-Assistant--RAG-Telegram-Bot](https://github.com/KonstantinVanov/Article-Assistant--RAG-Telegram-Bot) | 53 | A sophisticated RAG (Retrieval-Augmented Generation) Telegram bot that transforms articles and documents into interactive knowledge bases. Upload PDF… | [SAFE](https://agentskillshub.top/skill/KonstantinVanov/Article-Assistant--RAG-Telegram-Bot/) |
 | [Mostafa-Abbasi/HyperTAG](https://github.com/Mostafa-Abbasi/HyperTAG) | 53 | HyperTAG Bot - AI-Generated Tags and Summaries for Telegram Messages | [SAFE](https://agentskillshub.top/skill/Mostafa-Abbasi/HyperTAG/) |
@@ -190,6 +189,7 @@ On 2026-10-10 we read the source of 20 of these bots. A bot needs a BotFather to
 | [c17hawke/chatGPT-Telegram-bot](https://github.com/c17hawke/chatGPT-Telegram-bot) | 6 | chatGPT-Telegram-bot | [SAFE](https://agentskillshub.top/skill/c17hawke/chatGPT-Telegram-bot/) |
 | [ibidathoillah/gemini-cli-telegram](https://github.com/ibidathoillah/gemini-cli-telegram) | 6 | Run Google Gemini CLI as a Telegram bot. AI coding assistant with project management, scheduled tasks, and autopilot mode. | [CAUTION](https://agentskillshub.top/skill/ibidathoillah/gemini-cli-telegram/) |
 | [rokoss21/OpenBot-2.0](https://github.com/rokoss21/OpenBot-2.0) | 6 | This Telegram bot interfaces with AI models via OpenRouter, enabling users to authenticate with an API key, select AI models for interaction, process… | [CAUTION](https://agentskillshub.top/skill/rokoss21/OpenBot-2.0/) |
+| [shakhruz/mila-agent](https://github.com/shakhruz/mila-agent) | 6 | Your own AI employee on Telegram. Open source. She answers clients, keeps your tasks, and asks before anything important. | [SAFE](https://agentskillshub.top/skill/shakhruz/mila-agent/) |
 | [Cloudveerge/Gemini-1.5-flash-AI-Telegram-Bot](https://github.com/Cloudveerge/Gemini-1.5-flash-AI-Telegram-Bot) | 5 | An intelligent, conversational Telegram bot built on Node.js, leveraging the gemini-1.5-flash generative AI model. | [SAFE](https://agentskillshub.top/skill/Cloudveerge/Gemini-1.5-flash-AI-Telegram-Bot/) |
 | [binnwkwk/SylvieAi-Telegram-Bot](https://github.com/binnwkwk/SylvieAi-Telegram-Bot) | 5 | This is the source code of the Sylvie AI telegram bot | [SAFE](https://agentskillshub.top/skill/binnwkwk/SylvieAi-Telegram-Bot/) |
 | [bisbeebucky/ai-bot](https://github.com/bisbeebucky/ai-bot) | 5 | AI Telegram personal finance bot with cashflow forecasting and overdraft prediction | [SAFE](https://agentskillshub.top/skill/bisbeebucky/ai-bot/) |
@@ -197,7 +197,6 @@ On 2026-10-10 we read the source of 20 of these bots. A bot needs a BotFather to
 | [djblack1209-coder/OpenClaw-Bot](https://github.com/djblack1209-coder/OpenClaw-Bot) | 5 | Cenlio is a desktop workspace for intelligence briefs, research and multi-agent workflows. Built with Tauri, React and Python. | [SAFE](https://agentskillshub.top/skill/djblack1209-coder/OpenClaw-Bot/) |
 | [flows-network/telegram-claude](https://github.com/flows-network/telegram-claude) | 5 |  | [SAFE](https://agentskillshub.top/skill/flows-network/telegram-claude/) |
 | [palaklohade/pdf_Sumarizer_telegram_bot](https://github.com/palaklohade/pdf_Sumarizer_telegram_bot) | 5 | A Telegram bot built with Python that summarizes PDF files using an LLM model. Users can send PDFs to the bot and receive concise summaries or answer… | [SAFE](https://agentskillshub.top/skill/palaklohade/pdf_Sumarizer_telegram_bot/) |
-| [shakhruz/mila-agent](https://github.com/shakhruz/mila-agent) | 5 | Your own AI employee on Telegram. Open source. She answers clients, keeps your tasks, and asks before anything important. | [SAFE](https://agentskillshub.top/skill/shakhruz/mila-agent/) |
 | [tanishra/Telegram-Smart-Agent-Bot](https://github.com/tanishra/Telegram-Smart-Agent-Bot) | 5 | SmartAgent Bot is an AI-powered Telegram bot built using n8n workflows and Google Gemini models. It processes both text and voice messages, intellige… | [SAFE](https://agentskillshub.top/skill/tanishra/Telegram-Smart-Agent-Bot/) |
 | [zkrige/zoidberg](https://github.com/zkrige/zoidberg) | 5 | Your own Claude on your own hardware, running on your Claude subscription instead of metered API credit. Talk to it on Telegram; it runs your schedul… | [SAFE](https://agentskillshub.top/skill/zkrige/zoidberg/) |
 
@@ -214,13 +213,13 @@ On 2026-10-10 we read the source of 20 of these bots. A bot needs a BotFather to
 
 | Repo | Stars | What it does | Security |
 |---|---:|---|---|
-| [overwirehq/claude-code-telegram](https://github.com/overwirehq/claude-code-telegram) | 2.8k | A powerful Telegram bot that provides remote access to Claude Code, enabling developers to interact with their projects from anywhere with full AI as… | [SAFE](https://agentskillshub.top/skill/overwirehq/claude-code-telegram/) |
+| [overwirehq/claude-code-telegram](https://github.com/overwirehq/claude-code-telegram) | 2.9k | A powerful Telegram bot that provides remote access to Claude Code, enabling developers to interact with their projects from anywhere with full AI as… | [SAFE](https://agentskillshub.top/skill/overwirehq/claude-code-telegram/) |
 | [grinev/opencode-telegram-bot](https://github.com/grinev/opencode-telegram-bot) | 1.4k | OpenCode mobile client via Telegram: run and monitor AI coding tasks from your phone while everything runs locally on your machine. OpenCode V2 suppo… | [SAFE](https://agentskillshub.top/skill/grinev/opencode-telegram-bot/) |
 | [banteg/takopi](https://github.com/banteg/takopi) | 1.1k | he just wants to help-pi! | [SAFE](https://agentskillshub.top/skill/banteg/takopi/) |
 | [hanxiao/claudecode-telegram](https://github.com/hanxiao/claudecode-telegram) | 613 | Telegram bridge for Claude Code | [SAFE](https://agentskillshub.top/skill/hanxiao/claudecode-telegram/) |
 | [PleasePrompto/ductor](https://github.com/PleasePrompto/ductor) | 467 | Run coding agents from Telegram, Matrix or Slack. Stream their work, resume sessions and automate jobs on your own machine. | [SAFE](https://agentskillshub.top/skill/PleasePrompto/ductor/) |
 | [duckbugio/flock](https://github.com/duckbugio/flock) | 454 | Autonomous AI dev-team bot | [SAFE](https://agentskillshub.top/skill/duckbugio/flock/) |
-| [SouravBeraAkaSpeed/xiryn](https://github.com/SouravBeraAkaSpeed/xiryn) | 450 | Xiryn — the open-source personal agent. Does everything Muse, Grok Bot and Dots do, on your own computer: each agent gets its own Linux desktop in Do… | [SAFE](https://agentskillshub.top/skill/SouravBeraAkaSpeed/xiryn/) |
+| [SouravBeraAkaSpeed/xiryn](https://github.com/SouravBeraAkaSpeed/xiryn) | 451 | Xiryn — the open-source personal agent. Does everything Muse, Grok Bot and Dots do, on your own computer: each agent gets its own Linux desktop in Do… | [SAFE](https://agentskillshub.top/skill/SouravBeraAkaSpeed/xiryn/) |
 | [godagoo/claude-telegram-relay](https://github.com/godagoo/claude-telegram-relay) | 333 | Minimal pattern for running Claude Code as an always-on Telegram bot. Cross-platform daemon setup included. | [SAFE](https://agentskillshub.top/skill/godagoo/claude-telegram-relay/) |
 | [alexei-led/ccgram](https://github.com/alexei-led/ccgram) | 295 | Telegram ↔ tmux/herdr/agterm bridge for Claude Code, Codex CLI, and Pi Agent. Monitor output, respond to prompts, manage parallel sessions. Control A… | [SAFE](https://agentskillshub.top/skill/alexei-led/ccgram/) |
 | [six-ddc/ccbot](https://github.com/six-ddc/ccbot) | 279 | Telegram ↔ tmux bridge for Claude Code: 1 topic = 1 window = 1 session | [SAFE](https://agentskillshub.top/skill/six-ddc/ccbot/) |
@@ -266,12 +265,12 @@ On 2026-10-10 we read the source of 20 of these bots. A bot needs a BotFather to
 | [kawaiipantsu/telegramdigger](https://github.com/kawaiipantsu/telegramdigger) | 10 | This tool is an implementation of the Telegram Bot API for Linux terminal use. It's ment for quick OSINT and grading useful information or to do thin… | [CAUTION](https://agentskillshub.top/skill/kawaiipantsu/telegramdigger/) |
 | [lucashcaraujo/claude-telegram](https://github.com/lucashcaraujo/claude-telegram) | 9 |  | [SAFE](https://agentskillshub.top/skill/lucashcaraujo/claude-telegram/) |
 | [NotMmd/tgharness](https://github.com/NotMmd/tgharness) | 8 | Telegram CLI and local MCP server for AI agents. Manage user accounts and bots via MTProto or the HTTP Bot API. Search chats and review messages befo… | [SAFE](https://agentskillshub.top/skill/NotMmd/tgharness/) |
+| [edwardjones7/keepos](https://github.com/edwardjones7/keepos) | 8 | An always-on personal AI agent that lives in your Obsidian vault: headless Claude Code, specialist agents with their own memory, scheduled jobs, a li… | [UNSAFE](https://agentskillshub.top/skill/edwardjones7/keepos/) |
 | [moeacgx/cc-switch-bot](https://github.com/moeacgx/cc-switch-bot) | 8 | Telegram Bot for managing Claude Code / Codex / Gemini provider switching, deployed on Cloudflare Workers | [CAUTION](https://agentskillshub.top/skill/moeacgx/cc-switch-bot/) |
 | [nguyencaotai1969/telegram-bot-router](https://github.com/nguyencaotai1969/telegram-bot-router) | 8 | Control Claude Code from Telegram: one bot, one group, each topic drives Claude Code in its own project folder. Photos & files both ways. | [SAFE](https://agentskillshub.top/skill/nguyencaotai1969/telegram-bot-router/) |
 | [qwwiwi/codex-cli-telegram-plugin](https://github.com/qwwiwi/codex-cli-telegram-plugin) | 8 | OpenAI Codex CLI as your personal agent in Telegram – a ready setup: autonomous work, parallel sessions, live status card, widgets, self-check. Built… | [CAUTION](https://agentskillshub.top/skill/qwwiwi/codex-cli-telegram-plugin/) |
 | [0xkaz/codex-gemini-telegram-bridge](https://github.com/0xkaz/codex-gemini-telegram-bridge) | 7 | Telegram bridges for running Codex CLI and Gemini CLI from a single authorized chat | [SAFE](https://agentskillshub.top/skill/0xkaz/codex-gemini-telegram-bridge/) |
 | [choiyounggi/cliclaw](https://github.com/choiyounggi/cliclaw) | 7 | Control coding agents on your Mac — Claude Code, Codex, Pi, Gemini — from your phone via Telegram. Kick off tasks, stream progress, and approve dange… | [SAFE](https://agentskillshub.top/skill/choiyounggi/cliclaw/) |
-| [edwardjones7/keepos](https://github.com/edwardjones7/keepos) | 7 | An always-on personal AI agent that lives in your Obsidian vault: headless Claude Code, specialist agents with their own memory, scheduled jobs, a li… | [UNSAFE](https://agentskillshub.top/skill/edwardjones7/keepos/) |
 | [kky42/anyagent](https://github.com/kky42/anyagent) | 7 | Run Codex, Claude, or Pi from Telegram. | [SAFE](https://agentskillshub.top/skill/kky42/anyagent/) |
 | [azalio/claude-telegram-skill](https://github.com/azalio/claude-telegram-skill) | 6 | Telegram bridge skill for Claude Code: notify-on-done + non-blocking two-way chat, multi-session, no daemon | [SAFE](https://agentskillshub.top/skill/azalio/claude-telegram-skill/) |
 | [ortegarod/openclaw-vps-deploy](https://github.com/ortegarod/openclaw-vps-deploy) | 6 | Deploy a personal OpenClaw agent to a fresh Ubuntu VPS with one command from your computer. Connects Claude and your Telegram bot, locks the server d… | [SAFE](https://agentskillshub.top/skill/ortegarod/openclaw-vps-deploy/) |
@@ -295,6 +294,7 @@ On 2026-10-10 we read the source of 20 of these bots. A bot needs a BotFather to
 
 <table><tr>
 <td align="center" valign="top"><a href="https://github.com/EvilFreelancer/tgfake"><img src="assets/previews/EvilFreelancer__tgfake.jpg" width="260" alt="EvilFreelancer/tgfake"></a><br><sub><a href="https://github.com/EvilFreelancer/tgfake">EvilFreelancer/tgfake</a></sub></td>
+<td align="center" valign="top"><a href="https://github.com/metawka/tg-bot-ultra-skill"><img src="assets/previews/metawka__tg-bot-ultra-skill.jpg" width="260" alt="metawka/tg-bot-ultra-skill"></a><br><sub><a href="https://github.com/metawka/tg-bot-ultra-skill">metawka/tg-bot-ultra-skill</a></sub></td>
 </tr></table>
 
 | Repo | Stars | What it does | Security |
@@ -321,6 +321,7 @@ On 2026-10-10 we read the source of 20 of these bots. A bot needs a BotFather to
 | [coderroleggg/telegram-bot-mcp](https://github.com/coderroleggg/telegram-bot-mcp) | 37 | Telegram Bot MCP | [SAFE](https://agentskillshub.top/skill/coderroleggg/telegram-bot-mcp/) |
 | [EvilFreelancer/tgfake](https://github.com/EvilFreelancer/tgfake) | 23 | Offline Telegram Bot API for testing bots, Mini Apps and LLM integrations. | [SAFE](https://agentskillshub.top/skill/EvilFreelancer/tgfake/) |
 | [keyvanarasteh/workers-lab](https://github.com/keyvanarasteh/workers-lab) | 20 | Open-source lab for building secure Telegram bots on Cloudflare Workers and Telegram Serverless | [SAFE](https://agentskillshub.top/skill/keyvanarasteh/workers-lab/) |
+| [LNX-USER/telegram-mini-app-template](https://github.com/LNX-USER/telegram-mini-app-template) | 19 | Telegram Mini App template: Django, React, aiogram, card, Stars and TON payments, Docker. Runs without a bot token. Ready for Claude and Cursor. | [SAFE](https://agentskillshub.top/skill/LNX-USER/telegram-mini-app-template/) |
 | [ProKaiiddo/BotAlto](https://github.com/ProKaiiddo/BotAlto) | 18 | BotAlto is an open-source platform for hosting and managing Telegram bots with a user-friendly dashboard. It allows you to create, manage, and deploy… | [SAFE](https://agentskillshub.top/skill/ProKaiiddo/BotAlto/) |
 | [mcieric/telegram-ai-bot-template](https://github.com/mcieric/telegram-ai-bot-template) | 15 | A minimal AI-powered Telegram bot template using OpenAI 🤖 | [SAFE](https://agentskillshub.top/skill/mcieric/telegram-ai-bot-template/) |
 | [Vicious-Cycle/shirdal](https://github.com/Vicious-Cycle/shirdal) | 12 | 🦅 Fast, async Python framework for Telegram Bot API 10.5 & Native MTProto 2.0 (bots & userbots) — HybridAdapter, Rust crypto (shircrypt), FSM & AI-na… | [CAUTION](https://agentskillshub.top/skill/Vicious-Cycle/shirdal/) |
@@ -346,11 +347,11 @@ On 2026-10-10 we read the source of 20 of these bots. A bot needs a BotFather to
 | [groupultra/telegram-search](https://github.com/groupultra/telegram-search) | 4.2k | 🔍 导出并模糊搜索 Telegram 聊天记录 \| Export and fuzzy search your Telegram chat history | [SAFE](https://agentskillshub.top/skill/groupultra/telegram-search/) |
 | [SpEcHiDe/AnyDLBot](https://github.com/SpEcHiDe/AnyDLBot) | 395 | An Open Source GPLv3 All-In-One Telegram Bot | [SAFE](https://agentskillshub.top/skill/SpEcHiDe/AnyDLBot/) |
 | [patheticGeek/torrent-aio-bot](https://github.com/patheticGeek/torrent-aio-bot) | 328 | A bot for searching and downloading torrents easily with website and telegram bot | [SAFE](https://agentskillshub.top/skill/patheticGeek/torrent-aio-bot/) |
-| [Priler/samurai](https://github.com/Priler/samurai) | 312 | Simple, yet effective auto-moderator bot for Telegram. With reports, logs, profanity filter, anti-spam AI, NSFW detection AI and more :3 | [SAFE](https://agentskillshub.top/skill/Priler/samurai/) |
+| [Priler/samurai](https://github.com/Priler/samurai) | 313 | Simple, yet effective auto-moderator bot for Telegram. With reports, logs, profanity filter, anti-spam AI, NSFW detection AI and more :3 | [SAFE](https://agentskillshub.top/skill/Priler/samurai/) |
 | [fabston/Telegram-Airdrop-Bot](https://github.com/fabston/Telegram-Airdrop-Bot) | 215 | 🎈 Manage your Telegram Airdrops on ERC-20, BEP-20 etc. tokens. | [SAFE](https://agentskillshub.top/skill/fabston/Telegram-Airdrop-Bot/) |
 | [akynazh/tg-search-bot](https://github.com/akynazh/tg-search-bot) | 202 | A smart AI telegram bot for searching and auto-saving. | [SAFE](https://agentskillshub.top/skill/akynazh/tg-search-bot/) |
 | [TheCaduceus/FileStreamBot](https://github.com/TheCaduceus/FileStreamBot) | 134 | An open-source Python Telegram bot to transmit Telegram files over HTTP. | [CAUTION](https://agentskillshub.top/skill/TheCaduceus/FileStreamBot/) |
-| [Derrors/reelay](https://github.com/Derrors/reelay) | 128 | 自托管的 Telegram → 115 网盘自动转存：AI 识别分享链接，审批后转存并按 Jellyfin/Emby 规范整理入库 | [SAFE](https://agentskillshub.top/skill/Derrors/reelay/) |
+| [Derrors/reelay](https://github.com/Derrors/reelay) | 129 | 自托管的 Telegram → 115 网盘自动转存：AI 识别分享链接，审批后转存并按 Jellyfin/Emby 规范整理入库 | [SAFE](https://agentskillshub.top/skill/Derrors/reelay/) |
 | [callsmusic/vcpb](https://github.com/callsmusic/vcpb) | 121 | [UNMAINTAINED] The first voice chat-related Telegram bot to be open-sourced. Uses MPV and has queue, stream & YouTube support. | [SAFE](https://agentskillshub.top/skill/callsmusic/vcpb/) |
 | [noob-mukesh/MukeshRobot](https://github.com/noob-mukesh/MukeshRobot) | 117 | An open source telegram group management and ai bot written in python with the help of python-telegram-bot, telethon and pyrogram using sqlalchemy an… | [SAFE](https://agentskillshub.top/skill/noob-mukesh/MukeshRobot/) |
 | [assimon/ai-anti-bot](https://github.com/assimon/ai-anti-bot) | 111 | AI-based anti-advertising robot for Telegram(基于AI的telegram反垃圾广告机器人) | [SAFE](https://agentskillshub.top/skill/assimon/ai-anti-bot/) |
@@ -441,4 +442,4 @@ Open an issue with the GitHub URL. It goes through the same review as every entr
 
 ---
 
-Machine-readable copy: [`data/skills.json`](data/skills.json). Generated 2026-12-31.
+Machine-readable copy: [`data/skills.json`](data/skills.json). Generated 2027-01-01.

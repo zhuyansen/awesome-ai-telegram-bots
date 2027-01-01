@@ -29,6 +29,16 @@
   "file": "HNF-FRN__Reel-watcher-telegram-Agent.gif",
   "still": "HNF-FRN__Reel-watcher-telegram-Agent.jpg"
  },
+ "LNX-USER/telegram-mini-app-template": {
+  "repo": "LNX-USER/telegram-mini-app-template",
+  "url": "https://raw.githubusercontent.com/LNX-USER/telegram-mini-app-template/HEAD/docs/images/demo.gif",
+  "alt": "The emulator: a menu, an order of coffee and its status",
+  "score": 4.85,
+  "type": "image/gif",
+  "bytes": 792036,
+  "file": "LNX-USER__telegram-mini-app-template.gif",
+  "still": "LNX-USER__telegram-mini-app-template.jpg"
+ },
  "SouravBeraAkaSpeed/xiryn": {
   "repo": "SouravBeraAkaSpeed/xiryn",
   "url": "https://raw.githubusercontent.com/SouravBeraAkaSpeed/xiryn/HEAD/docs/assets/workstation.png",
